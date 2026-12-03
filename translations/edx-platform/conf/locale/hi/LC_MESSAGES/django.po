@@ -24999,3 +24999,274 @@ msgstr[1] "{total} में से {done} कोर्स पूरे"
 
 msgid "{title} — {url}"
 msgstr "{title} — {url}"
+
+# Program Manager — latest UI copy (static strings)
+
+msgid "See who is enrolled and how many courses each learner has finished."
+msgstr "देखें कौन नामांकित है और प्रत्येक शिक्षार्थी ने कितने कोर्स पूरे किए हैं।"
+
+msgid "Create promo codes that discount paid {plural} at checkout."
+msgstr "चेकआउट पर सशुल्क {plural} के लिए छूट वाले प्रोमो कोड बनाएँ।"
+
+msgid "See who bought a {singular}, what they paid, and their billing details."
+msgstr "देखें किसने {singular} खरीदा, कितना भुगतान किया, और बिलिंग विवरण।"
+
+msgid "A sample appears on the program page."
+msgstr "एक नमूना प्रोग्राम पेज पर दिखता है।"
+
+msgid "Build your own in Certificate Manager"
+msgstr "Certificate Manager में अपना बनाएँ"
+
+msgid "Free for everyone. After you save, enroll people by email below."
+msgstr "सभी के लिए निःशुल्क। सेव करने के बाद नीचे ईमेल से लोगों को नामांकित करें।"
+
+msgid "Learners pay your price. After you save, you can also enroll by email."
+msgstr "शिक्षार्थी आपकी कीमत चुकाते हैं। सेव के बाद ईमेल से भी नामांकन कर सकते हैं।"
+
+msgid "Invite only. After you save, enroll people by email below."
+msgstr "केवल आमंत्रण। सेव के बाद नीचे ईमेल से लोगों को नामांकित करें।"
+
+msgid "Existing users enroll right away. New emails get an account and a password email."
+msgstr "मौजूदा उपयोगकर्ता तुरंत नामांकित होते हैं। नए ईमेल पर खाता और पासवर्ड ईमेल मिलता है।"
+
+msgid "Add each person with a name, short bio, and photo for “Meet your instructors.”"
+msgstr "प्रत्येक व्यक्ति का नाम, संक्षिप्त परिचय और फोटो जोड़ें — “अपने प्रशिक्षकों से मिलें” के लिए।"
+
+msgid "See who is enrolled and how far they have progressed through each course."
+msgstr "देखें कौन नामांकित है और प्रत्येक कोर्स में उनकी प्रगति कितनी है।"
+
+msgid "Review every enroll and unenroll batch for this {singular}."
+msgstr "इस {singular} के हर नामांकन/निरस्तीकरण बैच की समीक्षा करें।"
+
+msgid "Combine courses into a {singular}. Learners join free, paid, or by invite — and earn a certificate when they finish."
+msgstr "कोर्स को एक {singular} में जोड़ें। शिक्षार्थी निःशुल्क, सशुल्क या आमंत्रण से जुड़ें — और पूरा करने पर प्रमाणपत्र पाएँ।"
+
+msgid "Save & apply"
+msgstr "सेव करें और लागू करें"
+
+msgid "This {singular} is already live. Use Save & apply on any step — it stays published."
+msgstr "यह {singular} पहले से लाइव है। किसी भी चरण पर «सेव करें और लागू करें» उपयोग करें — यह प्रकाशित रहता है।"
+
+msgid "Use Save draft anytime to keep working later. Finish with Save on the last step to publish."
+msgstr "बाद में काम जारी रखने के लिए कभी भी ड्राफ्ट सेव करें। प्रकाशित करने के लिए अंतिम चरण पर सेव करें।"
+
+msgid "Live Preview"
+msgstr "लाइव पूर्वावलोकन"
+
+msgid "Batch history"
+msgstr "बैच इतिहास"
+
+msgid "No batches yet. Results show here after you enroll or unenroll."
+msgstr "अभी कोई बैच नहीं। नामांकन या निरस्तीकरण के बाद परिणाम यहाँ दिखेंगे।"
+
+msgid "Valid until must be a future date and time."
+msgstr "«Valid until» भविष्य की तारीख और समय होना चाहिए।"
+
+msgid "Opens {date}"
+msgstr "{date} को खुलेगा"
+
+msgid "Save draft"
+msgstr "ड्राफ्ट सेव करें"
+
+msgid "Save & publish"
+msgstr "सेव करें और प्रकाशित करें"
+
+# Program Manager — remaining static UI strings
+
+msgid "1 program"
+msgstr "1 प्रोग्राम"
+
+msgid "16:9 preview"
+msgstr "16:9 पूर्वावलोकन"
+
+msgid "Add instructor"
+msgstr "प्रशिक्षक जोड़ें"
+
+msgid "All Programs"
+msgstr "सभी प्रोग्राम"
+
+msgid "Batch failed."
+msgstr "बैच विफल।"
+
+msgid "Category and Instructors details"
+msgstr "श्रेणी और प्रशिक्षक विवरण"
+
+msgid "Certificate preview title:"
+msgstr "प्रमाणपत्र पूर्वावलोकन शीर्षक:"
+
+msgid "Choose one or more {plural}. The same promo code will apply to each selected {singular}."
+msgstr "एक या अधिक {plural} चुनें। वही प्रोमो कोड प्रत्येक चुने गए {singular} पर लागू होगा।"
+
+msgid "Copy invite link"
+msgstr "आमंत्रण लिंक कॉपी करें"
+
+msgid "Could not load coupons."
+msgstr "कूपन लोड नहीं हो सके।"
+
+msgid "Could not remove the coupon."
+msgstr "कूपन हटाया नहीं जा सका।"
+
+msgid "Could not save the coupon."
+msgstr "कूपन सेव नहीं हो सका।"
+
+msgid "Coupons"
+msgstr "कूपन"
+
+msgid "Create coupon"
+msgstr "कूपन बनाएँ"
+
+msgid "Currency comes from Ecommerce Configuration for the whole site (courses and programs)."
+msgstr "मुद्रा पूरी साइट के Ecommerce Configuration से आती है (कोर्स और प्रोग्राम)।"
+
+msgid "Delete this {singular}? All enrolled learners will be removed, lose their certificates, and be unenrolled from its courses (unless those courses are in another {singular} they still belong to). This cannot be undone."
+msgstr "यह {singular} हटाएँ? सभी नामांकित शिक्षार्थी हट जाएँगे, उनके प्रमाणपत्र चले जाएँगे, और इसके कोर्स से अन-एनरोल होंगे (जब तक वे कोर्स किसी अन्य {singular} में न हों)। यह वापस नहीं होगा।"
+
+msgid "Download Certificate"
+msgstr "प्रमाणपत्र डाउनलोड करें"
+
+msgid "Download or share your certificate:"
+msgstr "अपना प्रमाणपत्र डाउनलोड या साझा करें:"
+
+msgid "Edit coupon"
+msgstr "कूपन संपादित करें"
+
+msgid "Enroll %(count)s people"
+msgstr "%(count)s लोगों को नामांकित करें"
+
+msgid "Enroll 1 person"
+msgstr "1 व्यक्ति को नामांकित करें"
+
+msgid "Enroll or unenroll people"
+msgstr "लोगों को नामांकित या अन-एनरोल करें"
+
+msgid "Enrollment in this {singular} is by invitation only"
+msgstr "इस {singular} में नामांकन केवल आमंत्रण से है"
+
+msgid "Enter a promo code name."
+msgstr "प्रोमो कोड नाम दर्ज करें।"
+
+msgid "Existing coupons"
+msgstr "मौजूदा कूपन"
+
+msgid "Instructor photo: square works best (about 400×400). JPG, PNG, or WebP. Max 5MB. Cropped to a circle."
+msgstr "प्रशिक्षक फोटो: वर्ग सबसे अच्छा (लगभग 400×400)। JPG, PNG, या WebP। अधिकतम 5MB। गोले में क्रॉप।"
+
+msgid "Invite by email"
+msgstr "ईमेल से आमंत्रित करें"
+
+msgid "Loading coupons…"
+msgstr "कूपन लोड हो रहे हैं…"
+
+msgid "No coupon"
+msgstr "कोई कूपन नहीं"
+
+msgid "No coupon found"
+msgstr "कोई कूपन नहीं मिला"
+
+msgid "No coupons yet."
+msgstr "अभी कोई कूपन नहीं।"
+
+msgid "No learners enrolled in this {singular} yet."
+msgstr "इस {singular} में अभी कोई शिक्षार्थी नामांकित नहीं।"
+
+msgid "No orders yet."
+msgstr "अभी कोई ऑर्डर नहीं।"
+
+msgid "No paid programs yet. Create a paid program first."
+msgstr "अभी कोई सशुल्क प्रोग्राम नहीं। पहले सशुल्क प्रोग्राम बनाएँ।"
+
+msgid "No programs match your filters."
+msgstr "आपके फ़िल्टर से कोई प्रोग्राम मेल नहीं खाता।"
+
+msgid "Orders"
+msgstr "ऑर्डर"
+
+msgid "Program certificate"
+msgstr "प्रोग्राम प्रमाणपत्र"
+
+msgid "Program invitation"
+msgstr "प्रोग्राम आमंत्रण"
+
+msgid "Program name"
+msgstr "प्रोग्राम नाम"
+
+msgid "Program, Degree, Pathway…"
+msgstr "प्रोग्राम, डिग्री, पाथवे…"
+
+msgid "Programs, Degrees, Pathways…"
+msgstr "प्रोग्राम, डिग्रियाँ, पाथवे…"
+
+msgid "Promo code name"
+msgstr "प्रोमो कोड नाम"
+
+msgid "Remove this coupon from the {singular}?"
+msgstr "इस {singular} से यह कूपन हटाएँ?"
+
+msgid "Remove this coupon?"
+msgstr "यह कूपन हटाएँ?"
+
+msgid "Save coupon"
+msgstr "कूपन सेव करें"
+
+msgid "Save the {singular} first, then enroll or unenroll."
+msgstr "पहले {singular} सेव करें, फिर नामांकन या अन-एनरोल करें।"
+
+msgid "Search by buyer, email, {singular}, or order number"
+msgstr "खरीदार, ईमेल, {singular}, या ऑर्डर नंबर से खोजें"
+
+msgid "Search {plural} or filter by category and enrollment type. Complete every mandatory course to earn a {singular} certificate."
+msgstr "{plural} खोजें या श्रेणी और नामांकन प्रकार से फ़िल्टर करें। {singular} प्रमाणपत्र के लिए हर अनिवार्य कोर्स पूरा करें।"
+
+msgid "Select at least one course before publishing."
+msgstr "प्रकाशित करने से पहले कम से कम एक कोर्स चुनें।"
+
+msgid "Set the promo code, discount, and which paid {plural} it applies to."
+msgstr "प्रोमो कोड, छूट, और किन सशुल्क {plural} पर लागू होगा सेट करें।"
+
+msgid "Short description / title"
+msgstr "संक्षिप्त विवरण / शीर्षक"
+
+msgid "Short description appears here."
+msgstr "संक्षिप्त विवरण यहाँ दिखता है।"
+
+msgid "This page is the proof: anyone with its address can check that {platform_name} issued this certificate."
+msgstr "यह पेज प्रमाण है: जिसका पता हो वह जाँच सकता है कि {platform_name} ने यह प्रमाणपत्र जारी किया।"
+
+msgid "Unenroll %(count)s people"
+msgstr "%(count)s लोगों को अन-एनरोल करें"
+
+msgid "Unenroll 1 person"
+msgstr "1 व्यक्ति को अन-एनरोल करें"
+
+msgid "Update coupon"
+msgstr "कूपन अपडेट करें"
+
+msgid "Update this promo code, then save. Changes apply right away."
+msgstr "यह प्रोमो कोड अपडेट करें, फिर सेव करें। बदलाव तुरंत लागू होते हैं।"
+
+msgid "View certificate"
+msgstr "प्रमाणपत्र देखें"
+
+msgid "You are editing an existing coupon."
+msgstr "आप एक मौजूदा कूपन संपादित कर रहे हैं।"
+
+msgid "You are editing coupon"
+msgstr "आप कूपन संपादित कर रहे हैं"
+
+msgid "You are enrolled — content unlocks on the start date."
+msgstr "आप नामांकित हैं — सामग्री प्रारंभ तिथि पर खुलेगी।"
+
+msgid "Your certificate has been downloaded."
+msgstr "आपका प्रमाणपत्र डाउनलोड हो गया।"
+
+msgid "{count} programs"
+msgstr "{count} प्रोग्राम"
+
+msgid "{plural_cap} you are enrolled in. Open a {singular} to see its courses and your progress."
+msgstr "जिन {plural_cap} में आप नामांकित हैं। कोर्स और प्रगति देखने के लिए एक {singular} खोलें।"
+
+msgid "{progress} for {email}"
+msgstr "{email} के लिए {progress}"
+
+msgid "{singular} certificate"
+msgstr "{singular} प्रमाणपत्र"

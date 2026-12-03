@@ -22101,3 +22101,274 @@ msgstr[1] ""
 
 msgid "{title} — {url}"
 msgstr ""
+
+# Program Manager — latest UI copy (static strings)
+
+msgid "See who is enrolled and how many courses each learner has finished."
+msgstr "See who is enrolled and how many courses each learner has finished."
+
+msgid "Create promo codes that discount paid {plural} at checkout."
+msgstr "Create promo codes that discount paid {plural} at checkout."
+
+msgid "See who bought a {singular}, what they paid, and their billing details."
+msgstr "See who bought a {singular}, what they paid, and their billing details."
+
+msgid "A sample appears on the program page."
+msgstr "A sample appears on the program page."
+
+msgid "Build your own in Certificate Manager"
+msgstr "Build your own in Certificate Manager"
+
+msgid "Free for everyone. After you save, enroll people by email below."
+msgstr "Free for everyone. After you save, enroll people by email below."
+
+msgid "Learners pay your price. After you save, you can also enroll by email."
+msgstr "Learners pay your price. After you save, you can also enroll by email."
+
+msgid "Invite only. After you save, enroll people by email below."
+msgstr "Invite only. After you save, enroll people by email below."
+
+msgid "Existing users enroll right away. New emails get an account and a password email."
+msgstr "Existing users enroll right away. New emails get an account and a password email."
+
+msgid "Add each person with a name, short bio, and photo for “Meet your instructors.”"
+msgstr "Add each person with a name, short bio, and photo for “Meet your instructors.”"
+
+msgid "See who is enrolled and how far they have progressed through each course."
+msgstr "See who is enrolled and how far they have progressed through each course."
+
+msgid "Review every enroll and unenroll batch for this {singular}."
+msgstr "Review every enroll and unenroll batch for this {singular}."
+
+msgid "Combine courses into a {singular}. Learners join free, paid, or by invite — and earn a certificate when they finish."
+msgstr "Combine courses into a {singular}. Learners join free, paid, or by invite — and earn a certificate when they finish."
+
+msgid "Save & apply"
+msgstr "Save & apply"
+
+msgid "This {singular} is already live. Use Save & apply on any step — it stays published."
+msgstr "This {singular} is already live. Use Save & apply on any step — it stays published."
+
+msgid "Use Save draft anytime to keep working later. Finish with Save on the last step to publish."
+msgstr "Use Save draft anytime to keep working later. Finish with Save on the last step to publish."
+
+msgid "Live Preview"
+msgstr "Live Preview"
+
+msgid "Batch history"
+msgstr "Batch history"
+
+msgid "No batches yet. Results show here after you enroll or unenroll."
+msgstr "No batches yet. Results show here after you enroll or unenroll."
+
+msgid "Valid until must be a future date and time."
+msgstr "Valid until must be a future date and time."
+
+msgid "Opens {date}"
+msgstr "Opens {date}"
+
+msgid "Save draft"
+msgstr "Save draft"
+
+msgid "Save & publish"
+msgstr "Save & publish"
+
+# Program Manager — remaining static UI strings
+
+msgid "1 program"
+msgstr "1 program"
+
+msgid "16:9 preview"
+msgstr "16:9 preview"
+
+msgid "Add instructor"
+msgstr "Add instructor"
+
+msgid "All Programs"
+msgstr "All Programs"
+
+msgid "Batch failed."
+msgstr "Batch failed."
+
+msgid "Category and Instructors details"
+msgstr "Category and Instructors details"
+
+msgid "Certificate preview title:"
+msgstr "Certificate preview title:"
+
+msgid "Choose one or more {plural}. The same promo code will apply to each selected {singular}."
+msgstr "Choose one or more {plural}. The same promo code will apply to each selected {singular}."
+
+msgid "Copy invite link"
+msgstr "Copy invite link"
+
+msgid "Could not load coupons."
+msgstr "Could not load coupons."
+
+msgid "Could not remove the coupon."
+msgstr "Could not remove the coupon."
+
+msgid "Could not save the coupon."
+msgstr "Could not save the coupon."
+
+msgid "Coupons"
+msgstr "Coupons"
+
+msgid "Create coupon"
+msgstr "Create coupon"
+
+msgid "Currency comes from Ecommerce Configuration for the whole site (courses and programs)."
+msgstr "Currency comes from Ecommerce Configuration for the whole site (courses and programs)."
+
+msgid "Delete this {singular}? All enrolled learners will be removed, lose their certificates, and be unenrolled from its courses (unless those courses are in another {singular} they still belong to). This cannot be undone."
+msgstr "Delete this {singular}? All enrolled learners will be removed, lose their certificates, and be unenrolled from its courses (unless those courses are in another {singular} they still belong to). This cannot be undone."
+
+msgid "Download Certificate"
+msgstr "Download Certificate"
+
+msgid "Download or share your certificate:"
+msgstr "Download or share your certificate:"
+
+msgid "Edit coupon"
+msgstr "Edit coupon"
+
+msgid "Enroll %(count)s people"
+msgstr "Enroll %(count)s people"
+
+msgid "Enroll 1 person"
+msgstr "Enroll 1 person"
+
+msgid "Enroll or unenroll people"
+msgstr "Enroll or unenroll people"
+
+msgid "Enrollment in this {singular} is by invitation only"
+msgstr "Enrollment in this {singular} is by invitation only"
+
+msgid "Enter a promo code name."
+msgstr "Enter a promo code name."
+
+msgid "Existing coupons"
+msgstr "Existing coupons"
+
+msgid "Instructor photo: square works best (about 400×400). JPG, PNG, or WebP. Max 5MB. Cropped to a circle."
+msgstr "Instructor photo: square works best (about 400×400). JPG, PNG, or WebP. Max 5MB. Cropped to a circle."
+
+msgid "Invite by email"
+msgstr "Invite by email"
+
+msgid "Loading coupons…"
+msgstr "Loading coupons…"
+
+msgid "No coupon"
+msgstr "No coupon"
+
+msgid "No coupon found"
+msgstr "No coupon found"
+
+msgid "No coupons yet."
+msgstr "No coupons yet."
+
+msgid "No learners enrolled in this {singular} yet."
+msgstr "No learners enrolled in this {singular} yet."
+
+msgid "No orders yet."
+msgstr "No orders yet."
+
+msgid "No paid programs yet. Create a paid program first."
+msgstr "No paid programs yet. Create a paid program first."
+
+msgid "No programs match your filters."
+msgstr "No programs match your filters."
+
+msgid "Orders"
+msgstr "Orders"
+
+msgid "Program certificate"
+msgstr "Program certificate"
+
+msgid "Program invitation"
+msgstr "Program invitation"
+
+msgid "Program name"
+msgstr "Program name"
+
+msgid "Program, Degree, Pathway…"
+msgstr "Program, Degree, Pathway…"
+
+msgid "Programs, Degrees, Pathways…"
+msgstr "Programs, Degrees, Pathways…"
+
+msgid "Promo code name"
+msgstr "Promo code name"
+
+msgid "Remove this coupon from the {singular}?"
+msgstr "Remove this coupon from the {singular}?"
+
+msgid "Remove this coupon?"
+msgstr "Remove this coupon?"
+
+msgid "Save coupon"
+msgstr "Save coupon"
+
+msgid "Save the {singular} first, then enroll or unenroll."
+msgstr "Save the {singular} first, then enroll or unenroll."
+
+msgid "Search by buyer, email, {singular}, or order number"
+msgstr "Search by buyer, email, {singular}, or order number"
+
+msgid "Search {plural} or filter by category and enrollment type. Complete every mandatory course to earn a {singular} certificate."
+msgstr "Search {plural} or filter by category and enrollment type. Complete every mandatory course to earn a {singular} certificate."
+
+msgid "Select at least one course before publishing."
+msgstr "Select at least one course before publishing."
+
+msgid "Set the promo code, discount, and which paid {plural} it applies to."
+msgstr "Set the promo code, discount, and which paid {plural} it applies to."
+
+msgid "Short description / title"
+msgstr "Short description / title"
+
+msgid "Short description appears here."
+msgstr "Short description appears here."
+
+msgid "This page is the proof: anyone with its address can check that {platform_name} issued this certificate."
+msgstr "This page is the proof: anyone with its address can check that {platform_name} issued this certificate."
+
+msgid "Unenroll %(count)s people"
+msgstr "Unenroll %(count)s people"
+
+msgid "Unenroll 1 person"
+msgstr "Unenroll 1 person"
+
+msgid "Update coupon"
+msgstr "Update coupon"
+
+msgid "Update this promo code, then save. Changes apply right away."
+msgstr "Update this promo code, then save. Changes apply right away."
+
+msgid "View certificate"
+msgstr "View certificate"
+
+msgid "You are editing an existing coupon."
+msgstr "You are editing an existing coupon."
+
+msgid "You are editing coupon"
+msgstr "You are editing coupon"
+
+msgid "You are enrolled — content unlocks on the start date."
+msgstr "You are enrolled — content unlocks on the start date."
+
+msgid "Your certificate has been downloaded."
+msgstr "Your certificate has been downloaded."
+
+msgid "{count} programs"
+msgstr "{count} programs"
+
+msgid "{plural_cap} you are enrolled in. Open a {singular} to see its courses and your progress."
+msgstr "{plural_cap} you are enrolled in. Open a {singular} to see its courses and your progress."
+
+msgid "{progress} for {email}"
+msgstr "{progress} for {email}"
+
+msgid "{singular} certificate"
+msgstr "{singular} certificate"

@@ -25538,3 +25538,274 @@ msgstr[2] "{done} de {total} cursos completados"
 
 msgid "{title} — {url}"
 msgstr "{title} — {url}"
+
+# Program Manager — latest UI copy (static strings)
+
+msgid "See who is enrolled and how many courses each learner has finished."
+msgstr "Consulta quién está inscrito y cuántos cursos completó cada estudiante."
+
+msgid "Create promo codes that discount paid {plural} at checkout."
+msgstr "Crea códigos promocionales que descuentan {plural} de pago al finalizar la compra."
+
+msgid "See who bought a {singular}, what they paid, and their billing details."
+msgstr "Consulta quién compró un {singular}, cuánto pagó y sus datos de facturación."
+
+msgid "A sample appears on the program page."
+msgstr "Aparece una muestra en la página del programa."
+
+msgid "Build your own in Certificate Manager"
+msgstr "Crea el tuyo en Certificate Manager"
+
+msgid "Free for everyone. After you save, enroll people by email below."
+msgstr "Gratis para todos. Después de guardar, inscribe personas por correo abajo."
+
+msgid "Learners pay your price. After you save, you can also enroll by email."
+msgstr "Los estudiantes pagan tu precio. Después de guardar, también puedes inscribir por correo."
+
+msgid "Invite only. After you save, enroll people by email below."
+msgstr "Solo por invitación. Después de guardar, inscribe personas por correo abajo."
+
+msgid "Existing users enroll right away. New emails get an account and a password email."
+msgstr "Los usuarios existentes se inscriben de inmediato. Los correos nuevos reciben cuenta y contraseña por email."
+
+msgid "Add each person with a name, short bio, and photo for “Meet your instructors.”"
+msgstr "Agrega cada persona con nombre, bio corta y foto para “Conoce a tus instructores”."
+
+msgid "See who is enrolled and how far they have progressed through each course."
+msgstr "Consulta quién está inscrito y qué tanto avanzó en cada curso."
+
+msgid "Review every enroll and unenroll batch for this {singular}."
+msgstr "Revisa cada lote de inscripción o baja de este {singular}."
+
+msgid "Combine courses into a {singular}. Learners join free, paid, or by invite — and earn a certificate when they finish."
+msgstr "Combina cursos en un {singular}. Los estudiantes se unen gratis, de pago o por invitación — y obtienen un certificado al terminar."
+
+msgid "Save & apply"
+msgstr "Guardar y aplicar"
+
+msgid "This {singular} is already live. Use Save & apply on any step — it stays published."
+msgstr "Este {singular} ya está publicado. Usa Guardar y aplicar en cualquier paso — sigue publicado."
+
+msgid "Use Save draft anytime to keep working later. Finish with Save on the last step to publish."
+msgstr "Usa Guardar borrador en cualquier momento para seguir después. Termina con Guardar en el último paso para publicar."
+
+msgid "Live Preview"
+msgstr "Vista previa en vivo"
+
+msgid "Batch history"
+msgstr "Historial de lotes"
+
+msgid "No batches yet. Results show here after you enroll or unenroll."
+msgstr "Aún no hay lotes. Los resultados aparecen aquí después de inscribir o dar de baja."
+
+msgid "Valid until must be a future date and time."
+msgstr "«Válido hasta» debe ser una fecha y hora futuras."
+
+msgid "Opens {date}"
+msgstr "Abre el {date}"
+
+msgid "Save draft"
+msgstr "Guardar borrador"
+
+msgid "Save & publish"
+msgstr "Guardar y publicar"
+
+# Program Manager — remaining static UI strings
+
+msgid "1 program"
+msgstr "1 programa"
+
+msgid "16:9 preview"
+msgstr "Vista previa 16:9"
+
+msgid "Add instructor"
+msgstr "Agregar instructor"
+
+msgid "All Programs"
+msgstr "Todos los programas"
+
+msgid "Batch failed."
+msgstr "Falló el lote."
+
+msgid "Category and Instructors details"
+msgstr "Detalles de categoría e instructores"
+
+msgid "Certificate preview title:"
+msgstr "Título de vista previa del certificado:"
+
+msgid "Choose one or more {plural}. The same promo code will apply to each selected {singular}."
+msgstr "Elige uno o más {plural}. El mismo código promo se aplicará a cada {singular} seleccionado."
+
+msgid "Copy invite link"
+msgstr "Copiar enlace de invitación"
+
+msgid "Could not load coupons."
+msgstr "No se pudieron cargar los cupones."
+
+msgid "Could not remove the coupon."
+msgstr "No se pudo quitar el cupón."
+
+msgid "Could not save the coupon."
+msgstr "No se pudo guardar el cupón."
+
+msgid "Coupons"
+msgstr "Cupones"
+
+msgid "Create coupon"
+msgstr "Crear cupón"
+
+msgid "Currency comes from Ecommerce Configuration for the whole site (courses and programs)."
+msgstr "La moneda proviene de la configuración de Ecommerce de todo el sitio (cursos y programas)."
+
+msgid "Delete this {singular}? All enrolled learners will be removed, lose their certificates, and be unenrolled from its courses (unless those courses are in another {singular} they still belong to). This cannot be undone."
+msgstr "¿Eliminar este {singular}? Se quitarán todos los inscritos, perderán certificados y se darán de baja de sus cursos (salvo que esos cursos estén en otro {singular} al que aún pertenezcan). No se puede deshacer."
+
+msgid "Download Certificate"
+msgstr "Descargar certificado"
+
+msgid "Download or share your certificate:"
+msgstr "Descarga o comparte tu certificado:"
+
+msgid "Edit coupon"
+msgstr "Editar cupón"
+
+msgid "Enroll %(count)s people"
+msgstr "Inscribir a %(count)s personas"
+
+msgid "Enroll 1 person"
+msgstr "Inscribir a 1 persona"
+
+msgid "Enroll or unenroll people"
+msgstr "Inscribir o dar de baja a personas"
+
+msgid "Enrollment in this {singular} is by invitation only"
+msgstr "La inscripción en este {singular} es solo por invitación"
+
+msgid "Enter a promo code name."
+msgstr "Ingresa un nombre de código promo."
+
+msgid "Existing coupons"
+msgstr "Cupones existentes"
+
+msgid "Instructor photo: square works best (about 400×400). JPG, PNG, or WebP. Max 5MB. Cropped to a circle."
+msgstr "Foto del instructor: mejor cuadrada (~400×400). JPG, PNG o WebP. Máx. 5MB. Se recorta en círculo."
+
+msgid "Invite by email"
+msgstr "Invitar por correo"
+
+msgid "Loading coupons…"
+msgstr "Cargando cupones…"
+
+msgid "No coupon"
+msgstr "Sin cupón"
+
+msgid "No coupon found"
+msgstr "No se encontró cupón"
+
+msgid "No coupons yet."
+msgstr "Aún no hay cupones."
+
+msgid "No learners enrolled in this {singular} yet."
+msgstr "Aún no hay estudiantes inscritos en este {singular}."
+
+msgid "No orders yet."
+msgstr "Aún no hay pedidos."
+
+msgid "No paid programs yet. Create a paid program first."
+msgstr "Aún no hay programas de pago. Crea uno primero."
+
+msgid "No programs match your filters."
+msgstr "Ningún programa coincide con tus filtros."
+
+msgid "Orders"
+msgstr "Pedidos"
+
+msgid "Program certificate"
+msgstr "Certificado del programa"
+
+msgid "Program invitation"
+msgstr "Invitación al programa"
+
+msgid "Program name"
+msgstr "Nombre del programa"
+
+msgid "Program, Degree, Pathway…"
+msgstr "Programa, título, ruta…"
+
+msgid "Programs, Degrees, Pathways…"
+msgstr "Programas, títulos, rutas…"
+
+msgid "Promo code name"
+msgstr "Nombre del código promo"
+
+msgid "Remove this coupon from the {singular}?"
+msgstr "¿Quitar este cupón del {singular}?"
+
+msgid "Remove this coupon?"
+msgstr "¿Quitar este cupón?"
+
+msgid "Save coupon"
+msgstr "Guardar cupón"
+
+msgid "Save the {singular} first, then enroll or unenroll."
+msgstr "Guarda el {singular} primero, luego inscribe o da de baja."
+
+msgid "Search by buyer, email, {singular}, or order number"
+msgstr "Busca por comprador, correo, {singular} o número de pedido"
+
+msgid "Search {plural} or filter by category and enrollment type. Complete every mandatory course to earn a {singular} certificate."
+msgstr "Busca {plural} o filtra por categoría y tipo de inscripción. Completa cada curso obligatorio para obtener el certificado del {singular}."
+
+msgid "Select at least one course before publishing."
+msgstr "Selecciona al menos un curso antes de publicar."
+
+msgid "Set the promo code, discount, and which paid {plural} it applies to."
+msgstr "Define el código promo, el descuento y a qué {plural} de pago aplica."
+
+msgid "Short description / title"
+msgstr "Descripción corta / título"
+
+msgid "Short description appears here."
+msgstr "La descripción corta aparece aquí."
+
+msgid "This page is the proof: anyone with its address can check that {platform_name} issued this certificate."
+msgstr "Esta página es la prueba: quien tenga su dirección puede verificar que {platform_name} emitió este certificado."
+
+msgid "Unenroll %(count)s people"
+msgstr "Dar de baja a %(count)s personas"
+
+msgid "Unenroll 1 person"
+msgstr "Dar de baja a 1 persona"
+
+msgid "Update coupon"
+msgstr "Actualizar cupón"
+
+msgid "Update this promo code, then save. Changes apply right away."
+msgstr "Actualiza este código promo y guarda. Los cambios se aplican de inmediato."
+
+msgid "View certificate"
+msgstr "Ver certificado"
+
+msgid "You are editing an existing coupon."
+msgstr "Estás editando un cupón existente."
+
+msgid "You are editing coupon"
+msgstr "Estás editando el cupón"
+
+msgid "You are enrolled — content unlocks on the start date."
+msgstr "Estás inscrito — el contenido se desbloquea en la fecha de inicio."
+
+msgid "Your certificate has been downloaded."
+msgstr "Tu certificado se descargó."
+
+msgid "{count} programs"
+msgstr "{count} programas"
+
+msgid "{plural_cap} you are enrolled in. Open a {singular} to see its courses and your progress."
+msgstr "{plural_cap} en los que estás inscrito. Abre un {singular} para ver sus cursos y tu progreso."
+
+msgid "{progress} for {email}"
+msgstr "{progress} para {email}"
+
+msgid "{singular} certificate"
+msgstr "Certificado del {singular}"

@@ -24784,3 +24784,274 @@ msgstr[5] "{done} من {total} دورة مكتملة"
 
 msgid "{title} — {url}"
 msgstr "{title} — {url}"
+
+# Program Manager — latest UI copy (static strings)
+
+msgid "See who is enrolled and how many courses each learner has finished."
+msgstr "اطّلع على من المسجّلون وكم دورة أكملها كل متعلّم."
+
+msgid "Create promo codes that discount paid {plural} at checkout."
+msgstr "أنشئ رموز ترويجية تمنح خصمًا على {plural} المدفوعة عند الدفع."
+
+msgid "See who bought a {singular}, what they paid, and their billing details."
+msgstr "اطّلع على من اشترى {singular}، وما دفعه، وتفاصيل الفوترة."
+
+msgid "A sample appears on the program page."
+msgstr "يظهر نموذج على صفحة البرنامج."
+
+msgid "Build your own in Certificate Manager"
+msgstr "أنشئ قالبك في مدير الشهادات"
+
+msgid "Free for everyone. After you save, enroll people by email below."
+msgstr "مجاني للجميع. بعد الحفظ، سجّل الأشخاص عبر البريد أدناه."
+
+msgid "Learners pay your price. After you save, you can also enroll by email."
+msgstr "يدفع المتعلّمون سعرك. بعد الحفظ يمكنك أيضًا التسجيل عبر البريد."
+
+msgid "Invite only. After you save, enroll people by email below."
+msgstr "بالدعوة فقط. بعد الحفظ، سجّل الأشخاص عبر البريد أدناه."
+
+msgid "Existing users enroll right away. New emails get an account and a password email."
+msgstr "يُسجَّل المستخدمون الحاليون فورًا. الرسائل الجديدة تحصل على حساب وبريد لكلمة المرور."
+
+msgid "Add each person with a name, short bio, and photo for “Meet your instructors.”"
+msgstr "أضف كل شخص باسم وسيرة قصيرة وصورة لقسم «تعرّف على مدرّبيك»."
+
+msgid "See who is enrolled and how far they have progressed through each course."
+msgstr "اطّلع على من المسجّلون ومدى تقدّمهم في كل دورة."
+
+msgid "Review every enroll and unenroll batch for this {singular}."
+msgstr "راجع كل دفعة تسجيل أو إلغاء تسجيل لهذا الـ {singular}."
+
+msgid "Combine courses into a {singular}. Learners join free, paid, or by invite — and earn a certificate when they finish."
+msgstr "اجمع الدورات في {singular}. ينضم المتعلّمون مجانًا أو مدفوعًا أو بدعوة — وينالون شهادة عند الإتمام."
+
+msgid "Save & apply"
+msgstr "حفظ وتطبيق"
+
+msgid "This {singular} is already live. Use Save & apply on any step — it stays published."
+msgstr "هذا الـ {singular} منشور بالفعل. استخدم «حفظ وتطبيق» في أي خطوة — ويبقى منشورًا."
+
+msgid "Use Save draft anytime to keep working later. Finish with Save on the last step to publish."
+msgstr "استخدم حفظ المسودة في أي وقت لمتابعة العمل لاحقًا. أنهِ بالحفظ في الخطوة الأخيرة للنشر."
+
+msgid "Live Preview"
+msgstr "معاينة مباشرة"
+
+msgid "Batch history"
+msgstr "سجل الدفعات"
+
+msgid "No batches yet. Results show here after you enroll or unenroll."
+msgstr "لا دفعات بعد. تظهر النتائج هنا بعد التسجيل أو إلغائه."
+
+msgid "Valid until must be a future date and time."
+msgstr "يجب أن يكون «صالح حتى» تاريخًا ووقتًا في المستقبل."
+
+msgid "Opens {date}"
+msgstr "يفتح في {date}"
+
+msgid "Save draft"
+msgstr "حفظ المسودة"
+
+msgid "Save & publish"
+msgstr "حفظ ونشر"
+
+# Program Manager — remaining static UI strings
+
+msgid "1 program"
+msgstr "برنامج واحد"
+
+msgid "16:9 preview"
+msgstr "معاينة 16:9"
+
+msgid "Add instructor"
+msgstr "إضافة مدرّس"
+
+msgid "All Programs"
+msgstr "كل البرامج"
+
+msgid "Batch failed."
+msgstr "فشلت الدفعة."
+
+msgid "Category and Instructors details"
+msgstr "تفاصيل الفئة والمدرّسين"
+
+msgid "Certificate preview title:"
+msgstr "عنوان معاينة الشهادة:"
+
+msgid "Choose one or more {plural}. The same promo code will apply to each selected {singular}."
+msgstr "اختر {plural} واحدًا أو أكثر. سيُطبَّق نفس الرمز الترويجي على كل {singular} محدد."
+
+msgid "Copy invite link"
+msgstr "نسخ رابط الدعوة"
+
+msgid "Could not load coupons."
+msgstr "تعذّر تحميل القسائم."
+
+msgid "Could not remove the coupon."
+msgstr "تعذّر إزالة القسيمة."
+
+msgid "Could not save the coupon."
+msgstr "تعذّر حفظ القسيمة."
+
+msgid "Coupons"
+msgstr "القسائم"
+
+msgid "Create coupon"
+msgstr "إنشاء قسيمة"
+
+msgid "Currency comes from Ecommerce Configuration for the whole site (courses and programs)."
+msgstr "العملة تأتي من إعدادات التجارة الإلكترونية للموقع بالكامل (الدورات والبرامج)."
+
+msgid "Delete this {singular}? All enrolled learners will be removed, lose their certificates, and be unenrolled from its courses (unless those courses are in another {singular} they still belong to). This cannot be undone."
+msgstr "هل تحذف هذا الـ {singular}؟ ستُزال كل التسجيلات وتُفقد الشهادات ويُلغى التسجيل من دوراته (ما لم تكن الدورات في {singular} آخر لا يزالون فيه). لا يمكن التراجع."
+
+msgid "Download Certificate"
+msgstr "تنزيل الشهادة"
+
+msgid "Download or share your certificate:"
+msgstr "نزّل شهادتك أو شاركها:"
+
+msgid "Edit coupon"
+msgstr "تعديل القسيمة"
+
+msgid "Enroll %(count)s people"
+msgstr "تسجيل %(count)s أشخاص"
+
+msgid "Enroll 1 person"
+msgstr "تسجيل شخص واحد"
+
+msgid "Enroll or unenroll people"
+msgstr "تسجيل الأشخاص أو إلغاء تسجيلهم"
+
+msgid "Enrollment in this {singular} is by invitation only"
+msgstr "التسجيل في هذا الـ {singular} بالدعوة فقط"
+
+msgid "Enter a promo code name."
+msgstr "أدخل اسم الرمز الترويجي."
+
+msgid "Existing coupons"
+msgstr "القسائم الحالية"
+
+msgid "Instructor photo: square works best (about 400×400). JPG, PNG, or WebP. Max 5MB. Cropped to a circle."
+msgstr "صورة المدرّس: المربع أفضل (~400×400). JPG أو PNG أو WebP. بحد أقصى 5MB. تُقصّ إلى دائرة."
+
+msgid "Invite by email"
+msgstr "دعوة عبر البريد"
+
+msgid "Loading coupons…"
+msgstr "جارٍ تحميل القسائم…"
+
+msgid "No coupon"
+msgstr "لا قسيمة"
+
+msgid "No coupon found"
+msgstr "لم يُعثر على قسيمة"
+
+msgid "No coupons yet."
+msgstr "لا قسائم بعد."
+
+msgid "No learners enrolled in this {singular} yet."
+msgstr "لا متعلّمين مسجّلين في هذا الـ {singular} بعد."
+
+msgid "No orders yet."
+msgstr "لا طلبات بعد."
+
+msgid "No paid programs yet. Create a paid program first."
+msgstr "لا برامج مدفوعة بعد. أنشئ برنامجًا مدفوعًا أولًا."
+
+msgid "No programs match your filters."
+msgstr "لا برامج تطابق عوامل التصفية."
+
+msgid "Orders"
+msgstr "الطلبات"
+
+msgid "Program certificate"
+msgstr "شهادة البرنامج"
+
+msgid "Program invitation"
+msgstr "دعوة البرنامج"
+
+msgid "Program name"
+msgstr "اسم البرنامج"
+
+msgid "Program, Degree, Pathway…"
+msgstr "برنامج، درجة، مسار…"
+
+msgid "Programs, Degrees, Pathways…"
+msgstr "برامج، درجات، مسارات…"
+
+msgid "Promo code name"
+msgstr "اسم الرمز الترويجي"
+
+msgid "Remove this coupon from the {singular}?"
+msgstr "إزالة هذه القسيمة من الـ {singular}؟"
+
+msgid "Remove this coupon?"
+msgstr "إزالة هذه القسيمة؟"
+
+msgid "Save coupon"
+msgstr "حفظ القسيمة"
+
+msgid "Save the {singular} first, then enroll or unenroll."
+msgstr "احفظ الـ {singular} أولًا، ثم سجّل أو ألغِ التسجيل."
+
+msgid "Search by buyer, email, {singular}, or order number"
+msgstr "ابحث بالمشتري أو البريد أو الـ {singular} أو رقم الطلب"
+
+msgid "Search {plural} or filter by category and enrollment type. Complete every mandatory course to earn a {singular} certificate."
+msgstr "ابحث في {plural} أو صفِّ حسب الفئة ونوع التسجيل. أكمل كل دورة إلزامية لنيل شهادة الـ {singular}."
+
+msgid "Select at least one course before publishing."
+msgstr "حدد دورة واحدة على الأقل قبل النشر."
+
+msgid "Set the promo code, discount, and which paid {plural} it applies to."
+msgstr "عيّن الرمز الترويجي والخصم و{plural} المدفوعة التي ينطبق عليها."
+
+msgid "Short description / title"
+msgstr "وصف قصير / عنوان"
+
+msgid "Short description appears here."
+msgstr "يظهر الوصف القصير هنا."
+
+msgid "This page is the proof: anyone with its address can check that {platform_name} issued this certificate."
+msgstr "هذه الصفحة إثبات: أي شخص لديه رابطها يمكنه التحقق أن {platform_name} أصدر هذه الشهادة."
+
+msgid "Unenroll %(count)s people"
+msgstr "إلغاء تسجيل %(count)s أشخاص"
+
+msgid "Unenroll 1 person"
+msgstr "إلغاء تسجيل شخص واحد"
+
+msgid "Update coupon"
+msgstr "تحديث القسيمة"
+
+msgid "Update this promo code, then save. Changes apply right away."
+msgstr "حدّث هذا الرمز الترويجي ثم احفظ. تُطبَّق التغييرات فورًا."
+
+msgid "View certificate"
+msgstr "عرض الشهادة"
+
+msgid "You are editing an existing coupon."
+msgstr "أنت تعدّل قسيمة موجودة."
+
+msgid "You are editing coupon"
+msgstr "أنت تعدّل القسيمة"
+
+msgid "You are enrolled — content unlocks on the start date."
+msgstr "أنت مسجّل — يُفتح المحتوى في تاريخ البدء."
+
+msgid "Your certificate has been downloaded."
+msgstr "تم تنزيل شهادتك."
+
+msgid "{count} programs"
+msgstr "{count} برامج"
+
+msgid "{plural_cap} you are enrolled in. Open a {singular} to see its courses and your progress."
+msgstr "{plural_cap} المسجّل فيها. افتح {singular} لعرض دوراته وتقدّمك."
+
+msgid "{progress} for {email}"
+msgstr "{progress} لـ {email}"
+
+msgid "{singular} certificate"
+msgstr "شهادة الـ {singular}"
