@@ -25659,3 +25659,18 @@ msgstr "{singular} नाम"
 
 msgid "{singular} registration"
 msgstr "{singular} पंजीकरण"
+
+# Program Manager — instructor plural
+
+msgid "{count} instructor"
+msgid_plural "{count} instructors"
+msgstr[0] "{count} प्रशिक्षक"
+msgstr[1] "{count} प्रशिक्षक"
+
+# Program Manager — instructor related
+
+msgid "{count} instructors"
+msgstr "{count} प्रशिक्षक"
+
+msgid "Meet your instructors"
+msgstr "अपने प्रशिक्षकों से मिलें"

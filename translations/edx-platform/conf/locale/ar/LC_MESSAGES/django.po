@@ -25444,3 +25444,22 @@ msgstr "اسم الـ {singular}"
 
 msgid "{singular} registration"
 msgstr "تسجيل الـ {singular}"
+
+# Program Manager — instructor plural
+
+msgid "{count} instructor"
+msgid_plural "{count} instructors"
+msgstr[0] "مدرّس واحد"
+msgstr[1] "مدرّسان"
+msgstr[2] "{count} مدرّسين"
+msgstr[3] "{count} مدرّسًا"
+msgstr[4] "{count} مدرّسًا"
+msgstr[5] "{count} مدرّس"
+
+# Program Manager — instructor related
+
+msgid "{count} instructors"
+msgstr "{count} مدرّسين"
+
+msgid "Meet your instructors"
+msgstr "تعرّف على مدرّبيك"

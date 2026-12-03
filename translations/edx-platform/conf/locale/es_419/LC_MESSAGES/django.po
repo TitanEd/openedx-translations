@@ -26198,3 +26198,18 @@ msgstr "Nombre del {singular}"
 
 msgid "{singular} registration"
 msgstr "Registro del {singular}"
+
+# Program Manager — instructor plural
+
+msgid "{count} instructor"
+msgid_plural "{count} instructors"
+msgstr[0] "{count} instructor"
+msgstr[1] "{count} instructores"
+
+# Program Manager — instructor related
+
+msgid "{count} instructors"
+msgstr "{count} instructores"
+
+msgid "Meet your instructors"
+msgstr "Conoce a tus instructores"
