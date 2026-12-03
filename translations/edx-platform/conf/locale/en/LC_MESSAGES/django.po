@@ -21797,3 +21797,307 @@ msgstr ""
 #: lms/templates/calculator/toggle_calculator.html
 msgid "|| (parallel resistors)"
 msgstr ""
+
+msgid "About this program"
+msgstr ""
+
+msgid "All selected courses are mandatory for the program certificate."
+msgstr ""
+
+msgid "Apply"
+msgstr ""
+
+msgid "Avg. progress"
+msgstr ""
+
+msgid "Browse"
+msgstr ""
+
+msgid "Browse Programs"
+msgstr ""
+
+msgid ""
+"Bundle existing courses into a program. Learners enroll free, paid, or by "
+"invitation, complete every course, then receive a program certificate with "
+"the program name."
+msgstr ""
+
+msgid "Buy Now"
+msgstr ""
+
+msgid "Certificate information"
+msgstr ""
+
+msgid "Certificate template"
+msgstr ""
+
+msgid "Check out {title}"
+msgstr ""
+
+msgid "Click to change."
+msgstr ""
+
+msgid "Comma-separated names"
+msgstr ""
+
+msgid "Complete every course in a program to earn a program certificate."
+msgstr ""
+
+msgid "Complete every course to earn the program certificate."
+msgstr ""
+
+msgid "Continue Program"
+msgstr ""
+
+msgid "Could not add this program to your cart."
+msgstr ""
+
+msgid "Could not enroll."
+msgstr ""
+
+msgid "Could not load learners."
+msgstr ""
+
+msgid "Could not load programs."
+msgstr ""
+
+msgid "Could not load progress."
+msgstr ""
+
+msgid "Could not load your programs. Try again."
+msgstr ""
+
+msgid "Could not save the program."
+msgstr ""
+
+msgid "Course completion"
+msgstr ""
+
+msgid "Courses in this program"
+msgstr ""
+
+msgid "Cover image"
+msgstr ""
+
+msgid "Create program"
+msgstr ""
+
+msgid "Edit program"
+msgstr ""
+
+msgid "Enrolled"
+msgstr ""
+
+msgid "Enrolled."
+msgstr ""
+
+msgid "Enrollment in this program is by invitation only"
+msgstr ""
+
+msgid "Enrollment type"
+msgstr ""
+
+msgid "Enter a program name."
+msgstr ""
+
+msgid "For example: Data Science Pathway"
+msgstr ""
+
+msgid "Invitation only"
+msgstr ""
+
+msgid "Learners in this program and how many courses they have completed."
+msgstr ""
+
+msgid ""
+"Learners see a sample of this template on the program page. Different "
+"programs can use different templates."
+msgstr ""
+
+msgid "Learning"
+msgstr ""
+
+msgid "Loading learners…"
+msgstr ""
+
+msgid "Loading programs…"
+msgstr ""
+
+msgid "Loading…"
+msgstr ""
+
+msgid "My Programs"
+msgstr ""
+
+msgid "Name, username or email"
+msgstr ""
+
+msgid "No learners enrolled in this program yet."
+msgstr ""
+
+msgid "No overview available yet."
+msgstr ""
+
+msgid "No preview available for this template yet."
+msgstr ""
+
+msgid "No programs published yet."
+msgstr ""
+
+msgid "No programs yet."
+msgstr ""
+
+msgid "No published courses in the catalogue yet."
+msgstr ""
+
+msgid "One line shown on the program card"
+msgstr ""
+
+msgid "Online payment is not available for this program yet."
+msgstr ""
+
+msgid "Open progress"
+msgstr ""
+
+msgid "Optional, e.g. SAVE20"
+msgstr ""
+
+msgid "Overall progress"
+msgstr ""
+
+msgid "Program"
+msgstr ""
+
+msgid "Program Management"
+msgstr ""
+
+msgid "Program Progress"
+msgstr ""
+
+msgid "Program Progress for {email}"
+msgstr ""
+
+msgid "Program cover"
+msgstr ""
+
+msgid ""
+"Programs you are enrolled in. Open a program to see its courses and your "
+"progress."
+msgstr ""
+
+msgid "Progress: {percent}%"
+msgstr ""
+
+msgid "Promo code"
+msgstr ""
+
+msgid "Promo discount %"
+msgstr ""
+
+msgid "Public page"
+msgstr ""
+
+msgid "Sample of the certificate you earn for this program ({template})."
+msgstr ""
+
+msgid "Sample of the certificate you earn when you complete this program."
+msgstr ""
+
+msgid "Sample program certificate"
+msgstr ""
+
+msgid "Save program"
+msgstr ""
+
+msgid ""
+"See who is enrolled, overall progress, and per-course completion. Open a "
+"learner’s study page to review the same pathway they see."
+msgstr ""
+
+msgid "Select at least one course."
+msgstr ""
+
+
+msgid "Estimate only — convert to see an approximate price in your currency. Checkout charges in the program currency."
+msgstr ""
+
+msgid "About currency conversion"
+msgstr ""
+
+msgid "Prices in other currencies are a preview. You pay in the program currency."
+msgstr ""
+
+msgid "Other currencies are estimates only."
+msgstr ""
+
+msgid "Currency preview only — payment is in the program currency."
+msgstr ""
+msgid "Selected currency"
+msgstr ""
+
+msgid "Share by email"
+msgstr ""
+
+msgid "Share on X (Twitter)"
+msgstr ""
+
+msgid "Short description"
+msgstr ""
+
+msgid "Shown on the home page and program cards. JPG or PNG, max 5MB."
+msgstr ""
+
+msgid "Sign in to enroll"
+msgstr ""
+
+msgid "Study page"
+msgstr ""
+
+msgid "Take a look at {title}"
+msgstr ""
+
+msgid "This program has no courses yet."
+msgstr ""
+
+msgid "This promo code is not valid."
+msgstr ""
+
+msgid "USD reference rate"
+msgstr ""
+
+msgid "Use default / none"
+msgstr ""
+
+msgid "View Progress"
+msgstr ""
+
+msgid "View course about page"
+msgstr ""
+
+msgid "View in Cart"
+msgstr ""
+
+msgid "View progress"
+msgstr ""
+
+msgid "What learners will achieve in this program"
+msgstr ""
+
+msgid "You are enrolled"
+msgstr ""
+
+msgid "You are not enrolled in any programs yet."
+msgstr ""
+
+msgid "{count} course"
+msgid_plural "{count} courses"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "{done} of {total} course complete"
+msgid_plural "{done} of {total} courses complete"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "{title} — {url}"
+msgstr ""

@@ -14792,6 +14792,7 @@ msgstr ""
 "साइन इन या रजिस्टर करें, और इस कोर्स में दाखिला लें।"
 
 # ---- TitanEd: platform strings missing from the upstream extraction ----
+
 #: lms/templates/peer_grading/peer_grading.html
 #, python-brace-format
 msgid ""
@@ -24685,3 +24686,316 @@ msgstr "प्रति कोर्स {weeks_to_complete} सप्ताह"
 #: lms/templates/calculator/toggle_calculator.html
 msgid "|| (parallel resistors)"
 msgstr "|| (समानांतर प्रतिरोधक)"
+
+msgid "About this program"
+msgstr "इस प्रोग्राम के बारे में"
+
+msgid "All selected courses are mandatory for the program certificate."
+msgstr "प्रोग्राम प्रमाणपत्र के लिए सभी चयनित कोर्स अनिवार्य हैं।"
+
+msgid "Apply"
+msgstr "लागू करें"
+
+msgid "Avg. progress"
+msgstr "औसत प्रगति"
+
+msgid "Browse"
+msgstr "ब्राउज़ करें"
+
+msgid "Browse Programs"
+msgstr "प्रोग्राम देखें"
+
+msgid ""
+"Bundle existing courses into a program. Learners enroll free, paid, or by "
+"invitation, complete every course, then receive a program certificate with "
+"the program name."
+msgstr ""
+"मौजूदा कोर्स को प्रोग्राम में जोड़ें। शिक्षार्थी मुफ़्त, सशुल्क या आमंत्रण "
+"से नामांकन करते हैं, हर कोर्स पूरा करते हैं, फिर प्रोग्राम नाम वाला "
+"प्रमाणपत्र पाते हैं।"
+
+msgid "Buy Now"
+msgstr "अभी खरीदें"
+
+msgid "Certificate information"
+msgstr "प्रमाणपत्र जानकारी"
+
+msgid "Certificate template"
+msgstr "प्रमाणपत्र टेम्पलेट"
+
+msgid "Check out {title}"
+msgstr "{title} देखें"
+
+msgid "Click to change."
+msgstr "बदलने के लिए क्लिक करें।"
+
+msgid "Comma-separated names"
+msgstr "अल्पविराम से अलग नाम"
+
+msgid "Complete every course in a program to earn a program certificate."
+msgstr "प्रोग्राम प्रमाणपत्र पाने के लिए प्रोग्राम का हर कोर्स पूरा करें।"
+
+msgid "Complete every course to earn the program certificate."
+msgstr "प्रोग्राम प्रमाणपत्र पाने के लिए हर कोर्स पूरा करें।"
+
+msgid "Continue Program"
+msgstr "प्रोग्राम जारी रखें"
+
+msgid "Could not add this program to your cart."
+msgstr "यह प्रोग्राम आपके कार्ट में नहीं जोड़ा जा सका।"
+
+msgid "Could not enroll."
+msgstr "नामांकन नहीं हो सका।"
+
+msgid "Could not load learners."
+msgstr "शिक्षार्थी लोड नहीं हो सके।"
+
+msgid "Could not load programs."
+msgstr "प्रोग्राम लोड नहीं हो सके।"
+
+msgid "Could not load progress."
+msgstr "प्रगति लोड नहीं हो सकी।"
+
+msgid "Could not load your programs. Try again."
+msgstr "आपके प्रोग्राम लोड नहीं हो सके। फिर कोशिश करें।"
+
+msgid "Could not save the program."
+msgstr "प्रोग्राम सहेजा नहीं जा सका।"
+
+msgid "Course completion"
+msgstr "कोर्स पूर्णता"
+
+msgid "Courses in this program"
+msgstr "इस प्रोग्राम के कोर्स"
+
+msgid "Cover image"
+msgstr "कवर छवि"
+
+msgid "Create program"
+msgstr "प्रोग्राम बनाएँ"
+
+msgid "Edit program"
+msgstr "प्रोग्राम संपादित करें"
+
+msgid "Enrolled"
+msgstr "नामांकित"
+
+msgid "Enrolled."
+msgstr "नामांकन हो गया।"
+
+msgid "Enrollment in this program is by invitation only"
+msgstr "इस प्रोग्राम में नामांकन केवल आमंत्रण से है"
+
+msgid "Enrollment type"
+msgstr "नामांकन प्रकार"
+
+msgid "Enter a program name."
+msgstr "प्रोग्राम का नाम दर्ज करें।"
+
+msgid "For example: Data Science Pathway"
+msgstr "उदाहरण: डेटा साइंस पाथवे"
+
+msgid "Invitation only"
+msgstr "केवल आमंत्रण"
+
+msgid "Learners in this program and how many courses they have completed."
+msgstr "इस प्रोग्राम के शिक्षार्थी और उन्होंने कितने कोर्स पूरे किए।"
+
+msgid ""
+"Learners see a sample of this template on the program page. Different "
+"programs can use different templates."
+msgstr ""
+"शिक्षार्थी प्रोग्राम पेज पर इस टेम्पलेट का नमूना देखते हैं। अलग प्रोग्राम "
+"अलग टेम्पलेट उपयोग कर सकते हैं।"
+
+msgid "Learning"
+msgstr "सीखना"
+
+msgid "Loading learners…"
+msgstr "शिक्षार्थी लोड हो रहे हैं…"
+
+msgid "Loading programs…"
+msgstr "प्रोग्राम लोड हो रहे हैं…"
+
+msgid "Loading…"
+msgstr "लोड हो रहा है…"
+
+msgid "My Programs"
+msgstr "मेरे प्रोग्राम"
+
+msgid "Name, username or email"
+msgstr "नाम, उपयोगकर्ता नाम या ईमेल"
+
+msgid "No learners enrolled in this program yet."
+msgstr "इस प्रोग्राम में अभी कोई शिक्षार्थी नामांकित नहीं है।"
+
+msgid "No overview available yet."
+msgstr "अभी कोई अवलोकन उपलब्ध नहीं है।"
+
+msgid "No preview available for this template yet."
+msgstr "इस टेम्पलेट का पूर्वावलोकन अभी उपलब्ध नहीं है।"
+
+msgid "No programs published yet."
+msgstr "अभी कोई प्रोग्राम प्रकाशित नहीं है।"
+
+msgid "No programs yet."
+msgstr "अभी कोई प्रोग्राम नहीं है।"
+
+msgid "No published courses in the catalogue yet."
+msgstr "कैटलॉग में अभी कोई प्रकाशित कोर्स नहीं है।"
+
+msgid "One line shown on the program card"
+msgstr "प्रोग्राम कार्ड पर दिखाई देने वाली एक पंक्ति"
+
+msgid "Online payment is not available for this program yet."
+msgstr "इस प्रोग्राम के लिए ऑनलाइन भुगतान अभी उपलब्ध नहीं है।"
+
+msgid "Open progress"
+msgstr "प्रगति खोलें"
+
+msgid "Optional, e.g. SAVE20"
+msgstr "वैकल्पिक, जैसे SAVE20"
+
+msgid "Overall progress"
+msgstr "कुल प्रगति"
+
+msgid "Program"
+msgstr "प्रोग्राम"
+
+msgid "Program Management"
+msgstr "प्रोग्राम प्रबंधन"
+
+msgid "Program Progress"
+msgstr "प्रोग्राम प्रगति"
+
+msgid "Program Progress for {email}"
+msgstr "{email} की प्रोग्राम प्रगति"
+
+msgid "Program cover"
+msgstr "प्रोग्राम कवर"
+
+msgid ""
+"Programs you are enrolled in. Open a program to see its courses and your "
+"progress."
+msgstr ""
+"वे प्रोग्राम जिनमें आप नामांकित हैं। कोर्स और प्रगति देखने के लिए प्रोग्राम "
+"खोलें।"
+
+msgid "Progress: {percent}%"
+msgstr "प्रगति: {percent}%"
+
+msgid "Promo code"
+msgstr "प्रोमो कोड"
+
+msgid "Promo discount %"
+msgstr "प्रोमो छूट %"
+
+msgid "Public page"
+msgstr "सार्वजनिक पेज"
+
+msgid "Sample of the certificate you earn for this program ({template})."
+msgstr "इस प्रोग्राम ({template}) के लिए मिलने वाले प्रमाणपत्र का नमूना।"
+
+msgid "Sample of the certificate you earn when you complete this program."
+msgstr "यह प्रोग्राम पूरा करने पर मिलने वाले प्रमाणपत्र का नमूना।"
+
+msgid "Sample program certificate"
+msgstr "नमूना प्रोग्राम प्रमाणपत्र"
+
+msgid "Save program"
+msgstr "प्रोग्राम सहेजें"
+
+msgid ""
+"See who is enrolled, overall progress, and per-course completion. Open a "
+"learner’s study page to review the same pathway they see."
+msgstr ""
+"कौन नामांकित है, कुल प्रगति और प्रति-कोर्स पूर्णता देखें। शिक्षार्थी का "
+"अध्ययन पेज खोलकर वही पथ देखें जो उन्हें दिखता है।"
+
+msgid "Select at least one course."
+msgstr "कम से कम एक कोर्स चुनें।"
+
+
+msgid "Estimate only — convert to see an approximate price in your currency. Checkout charges in the program currency."
+msgstr "केवल अनुमान — अपनी मुद्रा में लगभग कीमत देखने के लिए बदलें। भुगतान प्रोग्राम की मुद्रा में लिया जाता है।"
+
+msgid "About currency conversion"
+msgstr "मुद्रा रूपांतरण के बारे में"
+
+msgid "Prices in other currencies are a preview. You pay in the program currency."
+msgstr "अन्य मुद्राओं में कीमतें केवल पूर्वावलोकन हैं। भुगतान प्रोग्राम की मुद्रा में होगा।"
+
+msgid "Other currencies are estimates only."
+msgstr "अन्य मुद्राएँ केवल अनुमान हैं।"
+
+msgid "Currency preview only — payment is in the program currency."
+msgstr "मुद्रा पूर्वावलोकन केवल — भुगतान प्रोग्राम की मुद्रा में होगा।"
+msgid "Selected currency"
+msgstr "चयनित मुद्रा"
+
+msgid "Share by email"
+msgstr "ईमेल से साझा करें"
+
+msgid "Share on X (Twitter)"
+msgstr "X (Twitter) पर साझा करें"
+
+msgid "Short description"
+msgstr "संक्षिप्त विवरण"
+
+msgid "Shown on the home page and program cards. JPG or PNG, max 5MB."
+msgstr "होम पेज और प्रोग्राम कार्ड पर दिखती है। JPG या PNG, अधिकतम 5MB।"
+
+msgid "Sign in to enroll"
+msgstr "नामांकन के लिए साइन इन करें"
+
+msgid "Study page"
+msgstr "अध्ययन पेज"
+
+msgid "Take a look at {title}"
+msgstr "{title} पर एक नज़र डालें"
+
+msgid "This program has no courses yet."
+msgstr "इस प्रोग्राम में अभी कोई कोर्स नहीं है।"
+
+msgid "This promo code is not valid."
+msgstr "यह प्रोमो कोड मान्य नहीं है।"
+
+msgid "USD reference rate"
+msgstr "USD संदर्भ दर"
+
+msgid "Use default / none"
+msgstr "डिफ़ॉल्ट / कोई नहीं"
+
+msgid "View Progress"
+msgstr "प्रगति देखें"
+
+msgid "View course about page"
+msgstr "कोर्स परिचय पेज देखें"
+
+msgid "View in Cart"
+msgstr "कार्ट में देखें"
+
+msgid "View progress"
+msgstr "प्रगति देखें"
+
+msgid "What learners will achieve in this program"
+msgstr "इस प्रोग्राम में शिक्षार्थी क्या हासिल करेंगे"
+
+msgid "You are enrolled"
+msgstr "आप नामांकित हैं"
+
+msgid "You are not enrolled in any programs yet."
+msgstr "आप अभी किसी प्रोग्राम में नामांकित नहीं हैं।"
+
+msgid "{count} course"
+msgid_plural "{count} courses"
+msgstr[0] "{count} कोर्स"
+msgstr[1] "{count} कोर्स"
+
+msgid "{done} of {total} course complete"
+msgid_plural "{done} of {total} courses complete"
+msgstr[0] "{total} में से {done} कोर्स पूरा"
+msgstr[1] "{total} में से {done} कोर्स पूरे"
+
+msgid "{title} — {url}"
+msgstr "{title} — {url}"

@@ -18327,7 +18327,7 @@ msgstr ""
 
 #: cms/templates/settings.html lms/templates/courseware/program_marketing.html
 msgid "Instructors"
-msgstr "المدرّسون"
+msgstr "المدربون"
 
 #: lms/djangoapps/instructor/views/api_v2.py
 msgid "Instructors cannot remove their own instructor access."
@@ -24465,3 +24465,322 @@ msgstr "{weeks_to_complete} أسابيع لكل مساق"
 #: lms/templates/calculator/toggle_calculator.html
 msgid "|| (parallel resistors)"
 msgstr "|| (مقاومات متوازية)"
+
+msgid "About this program"
+msgstr "حول هذا البرنامج"
+
+msgid "All selected courses are mandatory for the program certificate."
+msgstr "جميع الدورات المحددة إلزامية لشهادة البرنامج."
+
+msgid "Apply"
+msgstr "تطبيق"
+
+msgid "Avg. progress"
+msgstr "متوسط التقدّم"
+
+msgid "Browse"
+msgstr "تصفح"
+
+msgid "Browse Programs"
+msgstr "تصفح البرامج"
+
+msgid ""
+"Bundle existing courses into a program. Learners enroll free, paid, or by "
+"invitation, complete every course, then receive a program certificate with "
+"the program name."
+msgstr ""
+"اجمع الدورات الحالية في برنامج. يسجّل المتعلمون مجاناً أو مدفوعاً أو بدعوة، "
+"ويكملون كل دورة، ثم يحصلون على شهادة باسم البرنامج."
+
+msgid "Buy Now"
+msgstr "اشترِ الآن"
+
+msgid "Certificate information"
+msgstr "معلومات الشهادة"
+
+msgid "Certificate template"
+msgstr "قالب الشهادة"
+
+msgid "Check out {title}"
+msgstr "اطّلع على {title}"
+
+msgid "Click to change."
+msgstr "انقر للتغيير."
+
+msgid "Comma-separated names"
+msgstr "أسماء مفصولة بفواصل"
+
+msgid "Complete every course in a program to earn a program certificate."
+msgstr "أكمل كل دورة في البرنامج للحصول على شهادة البرنامج."
+
+msgid "Complete every course to earn the program certificate."
+msgstr "أكمل كل دورة للحصول على شهادة البرنامج."
+
+msgid "Continue Program"
+msgstr "متابعة البرنامج"
+
+msgid "Could not add this program to your cart."
+msgstr "تعذّر إضافة هذا البرنامج إلى سلتك."
+
+msgid "Could not enroll."
+msgstr "تعذّر التسجيل."
+
+msgid "Could not load learners."
+msgstr "تعذّر تحميل المتعلمين."
+
+msgid "Could not load programs."
+msgstr "تعذّر تحميل البرامج."
+
+msgid "Could not load progress."
+msgstr "تعذّر تحميل التقدّم."
+
+msgid "Could not load your programs. Try again."
+msgstr "تعذّر تحميل برامجك. حاول مرة أخرى."
+
+msgid "Could not save the program."
+msgstr "تعذّر حفظ البرنامج."
+
+msgid "Course completion"
+msgstr "إكمال الدورة"
+
+msgid "Courses in this program"
+msgstr "دورات هذا البرنامج"
+
+msgid "Cover image"
+msgstr "صورة الغلاف"
+
+msgid "Create program"
+msgstr "إنشاء برنامج"
+
+msgid "Edit program"
+msgstr "تعديل البرنامج"
+
+msgid "Enrolled"
+msgstr "المسجّلون"
+
+msgid "Enrolled."
+msgstr "تم التسجيل."
+
+msgid "Enrollment in this program is by invitation only"
+msgstr "التسجيل في هذا البرنامج بدعوة فقط"
+
+msgid "Enrollment type"
+msgstr "نوع التسجيل"
+
+msgid "Enter a program name."
+msgstr "أدخل اسم البرنامج."
+
+msgid "For example: Data Science Pathway"
+msgstr "مثال: مسار علوم البيانات"
+
+msgid "Invitation only"
+msgstr "بدعوة فقط"
+
+msgid "Learners in this program and how many courses they have completed."
+msgstr "المتعلمون في هذا البرنامج وعدد الدورات التي أكملوها."
+
+msgid ""
+"Learners see a sample of this template on the program page. Different "
+"programs can use different templates."
+msgstr ""
+"يرى المتعلمون عيّنة من هذا القالب في صفحة البرنامج. يمكن للبرامج المختلفة "
+"استخدام قوالب مختلفة."
+
+msgid "Learning"
+msgstr "التعلّم"
+
+msgid "Loading learners…"
+msgstr "جارٍ تحميل المتعلمين…"
+
+msgid "Loading programs…"
+msgstr "جارٍ تحميل البرامج…"
+
+msgid "Loading…"
+msgstr "جارٍ التحميل…"
+
+msgid "My Programs"
+msgstr "برامجي"
+
+msgid "Name, username or email"
+msgstr "الاسم أو اسم المستخدم أو البريد"
+
+msgid "No learners enrolled in this program yet."
+msgstr "لا يوجد متعلمون مسجّلون في هذا البرنامج بعد."
+
+msgid "No overview available yet."
+msgstr "لا تتوفر نظرة عامة بعد."
+
+msgid "No preview available for this template yet."
+msgstr "لا تتوفر معاينة لهذا القالب بعد."
+
+msgid "No programs published yet."
+msgstr "لا توجد برامج منشورة بعد."
+
+msgid "No programs yet."
+msgstr "لا توجد برامج بعد."
+
+msgid "No published courses in the catalogue yet."
+msgstr "لا توجد دورات منشورة في الكتالوج بعد."
+
+msgid "One line shown on the program card"
+msgstr "سطر واحد يظهر على بطاقة البرنامج"
+
+msgid "Online payment is not available for this program yet."
+msgstr "الدفع عبر الإنترنت غير متاح لهذا البرنامج بعد."
+
+msgid "Open progress"
+msgstr "فتح التقدّم"
+
+msgid "Optional, e.g. SAVE20"
+msgstr "اختياري، مثل SAVE20"
+
+msgid "Overall progress"
+msgstr "التقدّم الإجمالي"
+
+msgid "Program"
+msgstr "برنامج"
+
+msgid "Program Management"
+msgstr "إدارة البرامج"
+
+msgid "Program Progress"
+msgstr "تقدّم البرنامج"
+
+msgid "Program Progress for {email}"
+msgstr "تقدّم البرنامج لـ {email}"
+
+msgid "Program cover"
+msgstr "غلاف البرنامج"
+
+msgid ""
+"Programs you are enrolled in. Open a program to see its courses and your "
+"progress."
+msgstr "البرامج المسجّل فيها. افتح برنامجاً لعرض دوراته وتقدّمك."
+
+msgid "Progress: {percent}%"
+msgstr "التقدّم: {percent}%"
+
+msgid "Promo code"
+msgstr "رمز ترويجي"
+
+msgid "Promo discount %"
+msgstr "نسبة الخصم الترويجي %"
+
+msgid "Public page"
+msgstr "الصفحة العامة"
+
+msgid "Sample of the certificate you earn for this program ({template})."
+msgstr "عيّنة من الشهادة التي تحصل عليها لهذا البرنامج ({template})."
+
+msgid "Sample of the certificate you earn when you complete this program."
+msgstr "عيّنة من الشهادة التي تحصل عليها عند إكمال هذا البرنامج."
+
+msgid "Sample program certificate"
+msgstr "عيّنة شهادة البرنامج"
+
+msgid "Save program"
+msgstr "حفظ البرنامج"
+
+msgid ""
+"See who is enrolled, overall progress, and per-course completion. Open a "
+"learner’s study page to review the same pathway they see."
+msgstr ""
+"اطّلع على المسجّلين والتقدّم الإجمالي وإكمال كل دورة. افتح صفحة دراسة "
+"المتعلم لمراجعة نفس المسار الذي يراه."
+
+msgid "Select at least one course."
+msgstr "اختر دورة واحدة على الأقل."
+
+
+msgid "Estimate only — convert to see an approximate price in your currency. Checkout charges in the program currency."
+msgstr "تقدير فقط — حوّل لترى سعراً تقريبياً بعملتك. يتم الدفع بعملة البرنامج."
+
+msgid "About currency conversion"
+msgstr "حول تحويل العملة"
+
+msgid "Prices in other currencies are a preview. You pay in the program currency."
+msgstr "الأسعار بالعملات الأخرى للمعاينة فقط. تدفع بعملة البرنامج."
+
+msgid "Other currencies are estimates only."
+msgstr "العملات الأخرى تقديرات فقط."
+
+msgid "Currency preview only — payment is in the program currency."
+msgstr "معاينة العملة فقط — الدفع بعملة البرنامج."
+msgid "Selected currency"
+msgstr "العملة المحددة"
+
+msgid "Share by email"
+msgstr "مشاركة عبر البريد"
+
+msgid "Share on X (Twitter)"
+msgstr "مشاركة على X (تويتر)"
+
+msgid "Short description"
+msgstr "وصف مختصر"
+
+msgid "Shown on the home page and program cards. JPG or PNG, max 5MB."
+msgstr ""
+"تظهر في الصفحة الرئيسية وبطاقات البرامج. JPG أو PNG، بحد أقصى 5 ميجابايت."
+
+msgid "Sign in to enroll"
+msgstr "سجّل الدخول للالتحاق"
+
+msgid "Study page"
+msgstr "صفحة الدراسة"
+
+msgid "Take a look at {title}"
+msgstr "ألقِ نظرة على {title}"
+
+msgid "This program has no courses yet."
+msgstr "لا يحتوي هذا البرنامج على دورات بعد."
+
+msgid "This promo code is not valid."
+msgstr "رمز الترويج هذا غير صالح."
+
+msgid "USD reference rate"
+msgstr "سعر مرجعي بالدولار الأمريكي"
+
+msgid "Use default / none"
+msgstr "استخدام الافتراضي / لا شيء"
+
+msgid "View Progress"
+msgstr "عرض التقدّم"
+
+msgid "View course about page"
+msgstr "عرض صفحة تعريف الدورة"
+
+msgid "View in Cart"
+msgstr "عرض في السلة"
+
+msgid "View progress"
+msgstr "عرض التقدّم"
+
+msgid "What learners will achieve in this program"
+msgstr "ما سيحققه المتعلمون في هذا البرنامج"
+
+msgid "You are enrolled"
+msgstr "أنت مسجّل"
+
+msgid "You are not enrolled in any programs yet."
+msgstr "لست مسجّلاً في أي برنامج بعد."
+
+msgid "{count} course"
+msgid_plural "{count} courses"
+msgstr[0] "{count} دورة"
+msgstr[1] "{count} دورة"
+msgstr[2] "{count} دورتان"
+msgstr[3] "{count} دورات"
+msgstr[4] "{count} دورة"
+msgstr[5] "{count} دورة"
+
+msgid "{done} of {total} course complete"
+msgid_plural "{done} of {total} courses complete"
+msgstr[0] "{done} من {total} دورة مكتملة"
+msgstr[1] "{done} من {total} دورة مكتملة"
+msgstr[2] "{done} من {total} دورتين مكتملتين"
+msgstr[3] "{done} من {total} دورات مكتملة"
+msgstr[4] "{done} من {total} دورة مكتملة"
+msgstr[5] "{done} من {total} دورة مكتملة"
+
+msgid "{title} — {url}"
+msgstr "{title} — {url}"
