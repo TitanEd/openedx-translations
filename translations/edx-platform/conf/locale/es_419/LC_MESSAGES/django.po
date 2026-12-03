@@ -25809,3 +25809,392 @@ msgstr "{progress} para {email}"
 
 msgid "{singular} certificate"
 msgstr "Certificado del {singular}"
+
+# Program Manager — complete remaining static strings
+
+msgid "%(count)s repeats are ignored."
+msgstr "Se ignoran %(count)s repeticiones."
+
+msgid "%(count)s results"
+msgstr "%(count)s resultados"
+
+msgid "(deleted {singular})"
+msgstr "({singular} eliminado)"
+
+msgid "0 courses"
+msgstr "0 cursos"
+
+msgid "1 course"
+msgstr "1 curso"
+
+msgid "1 repeat is ignored."
+msgstr "Se ignora 1 repetición."
+
+msgid "A learner"
+msgstr "Un estudiante"
+
+msgid "Accepted"
+msgstr "Aceptada"
+
+msgid "Account created"
+msgstr "Cuenta creada"
+
+msgid "All paid {plural}"
+msgstr "Todos los {plural} de pago"
+
+msgid "All {plural}"
+msgstr "Todos los {plural}"
+
+msgid "Already enrolled"
+msgstr "Ya inscrito"
+
+msgid "Arabic"
+msgstr "Árabe"
+
+msgid "Breadcrumb"
+msgstr "Ruta de navegación"
+
+msgid "Browse {plural}"
+msgstr "Explorar {plural}"
+
+msgid "Buyer"
+msgstr "Comprador"
+
+msgid "Certificate ready: {program}"
+msgstr "Certificado listo: {program}"
+
+msgid "Change photo"
+msgstr "Cambiar foto"
+
+msgid "Check these, they do not look like an e-mail address or a username: %(names)s"
+msgstr "Revisa estos; no parecen correo o usuario: %(names)s"
+
+msgid "Chinese"
+msgstr "Chino"
+
+msgid "Clear all"
+msgstr "Borrar todo"
+
+msgid "Copied"
+msgstr "Copiado"
+
+msgid "Copy link"
+msgstr "Copiar enlace"
+
+msgid "Could not accept invitation"
+msgstr "No se pudo aceptar la invitación"
+
+msgid "Could not copy the link. Copy it from the address bar."
+msgstr "No se pudo copiar el enlace. Cópialo de la barra de direcciones."
+
+msgid "Could not delete the {singular}."
+msgstr "No se pudo eliminar el {singular}."
+
+msgid "Could not load invitations."
+msgstr "No se pudieron cargar las invitaciones."
+
+msgid "Could not load {plural}."
+msgstr "No se pudieron cargar los {plural}."
+
+msgid "Could not save the {singular}."
+msgstr "No se pudo guardar el {singular}."
+
+msgid "Could not send invitation."
+msgstr "No se pudo enviar la invitación."
+
+msgid "Courses in this {singular}"
+msgstr "Cursos en este {singular}"
+
+msgid "Create steps"
+msgstr "Pasos de creación"
+
+msgid "Create {singular}"
+msgstr "Crear {singular}"
+
+msgid "Discount %"
+msgstr "Descuento %"
+
+msgid "Done"
+msgstr "Listo"
+
+msgid "Download sample CSV"
+msgstr "Descargar CSV de ejemplo"
+
+msgid "Edit {singular}"
+msgstr "Editar {singular}"
+
+msgid "Editing in:"
+msgstr "Editando en:"
+
+msgid "Email addresses"
+msgstr "Direcciones de correo"
+
+msgid "Enrolled in {program}"
+msgstr "Inscrito en {program}"
+
+msgid "Enter English singular and plural."
+msgstr "Ingresa singular y plural en inglés."
+
+msgid "Enter a discount percent between 1 and 100."
+msgstr "Ingresa un descuento entre 1 y 100."
+
+msgid "Enter a {singular} name."
+msgstr "Ingresa un nombre de {singular}."
+
+msgid "Enter the word in each language (EN, AR, ES, HI). When the site language changes, menus, cards, Control Hub, and emails use that language’s name."
+msgstr "Ingresa la palabra en cada idioma (EN, AR, ES, HI). Al cambiar el idioma del sitio, menús, tarjetas, Control Hub y correos usan ese nombre."
+
+msgid "Expired / inactive"
+msgstr "Vencido / inactivo"
+
+msgid "Explore {plural}"
+msgstr "Explorar {plural}"
+
+msgid "Filters"
+msgstr "Filtros"
+
+msgid "Find your next {singular}"
+msgstr "Encuentra tu próximo {singular}"
+
+msgid "French"
+msgstr "Francés"
+
+msgid "German"
+msgstr "Alemán"
+
+msgid "Give them access to this {singular}"
+msgstr "Dales acceso a este {singular}"
+
+msgid "Hindi"
+msgstr "Hindi"
+
+msgid "Image too large — max 5MB is accepted."
+msgstr "Imagen demasiado grande — máximo 5MB."
+
+msgid "Invitation accepted"
+msgstr "Invitación aceptada"
+
+msgid "Invitation already accepted"
+msgstr "Invitación ya aceptada"
+
+msgid "Invitation not found"
+msgstr "Invitación no encontrada"
+
+msgid "Invitation: {program}"
+msgstr "Invitación: {program}"
+
+msgid "Invitations"
+msgstr "Invitaciones"
+
+msgid "JSON list of instructors: "
+msgstr "Lista JSON de instructores: "
+
+msgid "Japanese"
+msgstr "Japonés"
+
+msgid "Korean"
+msgstr "Coreano"
+
+msgid "Leave empty for no expiry. Past dates and times are not allowed."
+msgstr "Déjalo vacío sin vencimiento. No se permiten fechas u horas pasadas."
+
+msgid "Link copied to the clipboard."
+msgstr "Enlace copiado al portapapeles."
+
+msgid "Loading {plural}…"
+msgstr "Cargando {plural}…"
+
+msgid "Most popular {plural}"
+msgstr "{plural} más populares"
+
+msgid "My {plural}"
+msgstr "Mis {plural}"
+
+msgid "Naming saved. Updating the page…"
+msgstr "Nombre guardado. Actualizando la página…"
+
+msgid "No expiry"
+msgstr "Sin vencimiento"
+
+msgid "No filters available yet."
+msgstr "Aún no hay filtros."
+
+msgid "No invitations yet."
+msgstr "Aún no hay invitaciones."
+
+msgid "No {plural} yet."
+msgstr "Aún no hay {plural}."
+
+msgid "Not started yet"
+msgstr "Aún no iniciado"
+
+msgid "One line shown on the {singular} card"
+msgstr "Una línea en la tarjeta del {singular}"
+
+msgid "Online payment is not available for this {singular} yet."
+msgstr "El pago en línea aún no está disponible para este {singular}."
+
+msgid "Optional Certificate Manager template used for the program certificate."
+msgstr "Plantilla opcional de Certificate Manager para el certificado del programa."
+
+msgid "Optional. Leave empty for no expiry date."
+msgstr "Opcional. Déjalo vacío sin fecha de vencimiento."
+
+msgid "Order Payment Confirmation — {program}"
+msgstr "Confirmación de pago — {program}"
+
+msgid "Paid {singular} purchases will appear here."
+msgstr "Las compras de {singular} de pago aparecerán aquí."
+
+msgid "PayPal"
+msgstr "PayPal"
+
+msgid "Portuguese"
+msgstr "Portugués"
+
+msgid "Preparing PDF…"
+msgstr "Preparando PDF…"
+
+msgid "Published"
+msgstr "Publicado"
+
+msgid "Receipt"
+msgstr "Recibo"
+
+msgid "Recommended 1280×720 (16:9). JPG, PNG, or WebP. Max 5MB."
+msgstr "Recomendado 1280×720 (16:9). JPG, PNG o WebP. Máx. 5MB."
+
+msgid "Revenue"
+msgstr "Ingresos"
+
+msgid "Revoked"
+msgstr "Revocada"
+
+msgid "Save naming"
+msgstr "Guardar nombres"
+
+msgid "Search by {singular} name"
+msgstr "Buscar por nombre de {singular}"
+
+msgid "Select at least one {singular}, or choose All {plural}."
+msgstr "Selecciona al menos un {singular}, o elige Todos los {plural}."
+
+msgid "Select the courses to add to this {singular}."
+msgstr "Selecciona los cursos para agregar a este {singular}."
+
+msgid "Send invitation"
+msgstr "Enviar invitación"
+
+msgid "Shown on the program page about the program certificate."
+msgstr "Se muestra en la página del programa sobre el certificado."
+
+msgid "Size is acceptable."
+msgstr "El tamaño es aceptable."
+
+msgid "Size is acceptable. Photo is cropped to a circle on the card."
+msgstr "El tamaño es aceptable. La foto se recorta en círculo en la tarjeta."
+
+msgid "Skipped"
+msgstr "Omitido"
+
+msgid "Spanish"
+msgstr "Español"
+
+msgid "Starts {date}"
+msgstr "Comienza el {date}"
+
+msgid "Take them from a file"
+msgstr "Tomarlos de un archivo"
+
+msgid "Take them out of this {singular}"
+msgstr "Sácalos de este {singular}"
+
+msgid "The PDF could not be made. Please try again."
+msgstr "No se pudo crear el PDF. Inténtalo de nuevo."
+
+msgid "The file is too large (2 MB at most)."
+msgstr "El archivo es demasiado grande (máx. 2 MB)."
+
+msgid "This invitation link is invalid or has been removed."
+msgstr "Este enlace de invitación no es válido o fue eliminado."
+
+msgid "Unenrolled from {program}"
+msgstr "Dado de baja de {program}"
+
+msgid "Unpublished"
+msgstr "No publicado"
+
+msgid "Upload photo"
+msgstr "Subir foto"
+
+msgid "Uploaded, but a clearer square photo (~400×400) looks better. This size is still accepted."
+msgstr "Subida, pero una foto cuadrada más clara (~400×400) se ve mejor. Este tamaño sigue aceptado."
+
+msgid "Uploaded, but a larger image looks better. Recommended 1280×720 (16:9). This size is still accepted."
+msgstr "Subida, pero una imagen más grande se ve mejor. Recomendado 1280×720 (16:9). Este tamaño sigue aceptado."
+
+msgid "Use JPG, PNG, or WebP."
+msgstr "Usa JPG, PNG o WebP."
+
+msgid "Use emails only — one per line, or separated by commas."
+msgstr "Solo correos — uno por línea, o separados por comas."
+
+msgid "View all {plural}"
+msgstr "Ver todos los {plural}"
+
+msgid "What do you call them?"
+msgstr "¿Cómo los llamas?"
+
+msgid "What do you call them? (singular)"
+msgstr "¿Cómo lo llamas? (singular)"
+
+msgid "What is naming?"
+msgstr "¿Qué es el nombramiento?"
+
+msgid "What learners earn when they finish"
+msgstr "Lo que obtienen al terminar"
+
+msgid "You are already enrolled in {program}."
+msgstr "Ya estás inscrito en {program}."
+
+msgid "You are enrolled in {program}. Open your progress to start learning."
+msgstr "Estás inscrito en {program}. Abre tu progreso para empezar."
+
+msgid "e.g. FLAT50"
+msgstr "p. ej. FLAT50"
+
+msgid "learner(s)"
+msgstr "estudiante(s)"
+
+msgid "v1: all program courses are mandatory for the program certificate."
+msgstr "v1: todos los cursos del programa son obligatorios para el certificado."
+
+msgid "{name} completed the program {program} on {platform}. "
+msgstr "{name} completó el programa {program} en {platform}. "
+
+msgid "{name}: {program} certificate"
+msgstr "{name}: certificado de {program}"
+
+msgid "{n} courses"
+msgstr "{n} cursos"
+
+msgid "{program} Certificate | {platform}"
+msgstr "Certificado de {program} | {platform}"
+
+msgid "{program} certificate"
+msgstr "Certificado de {program}"
+
+msgid "{singular} Management"
+msgstr "Gestión de {singular}"
+
+msgid "{singular} Progress"
+msgstr "Progreso del {singular}"
+
+msgid "{singular} invitation"
+msgstr "Invitación al {singular}"
+
+msgid "{singular} name"
+msgstr "Nombre del {singular}"
+
+msgid "{singular} registration"
+msgstr "Registro del {singular}"

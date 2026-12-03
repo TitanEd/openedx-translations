@@ -25055,3 +25055,392 @@ msgstr "{progress} لـ {email}"
 
 msgid "{singular} certificate"
 msgstr "شهادة الـ {singular}"
+
+# Program Manager — complete remaining static strings
+
+msgid "%(count)s repeats are ignored."
+msgstr "تم تجاهل %(count)s تكرارًا."
+
+msgid "%(count)s results"
+msgstr "%(count)s نتيجة"
+
+msgid "(deleted {singular})"
+msgstr "({singular} محذوف)"
+
+msgid "0 courses"
+msgstr "0 دورات"
+
+msgid "1 course"
+msgstr "دورة واحدة"
+
+msgid "1 repeat is ignored."
+msgstr "تم تجاهل تكرار واحد."
+
+msgid "A learner"
+msgstr "متعلّم"
+
+msgid "Accepted"
+msgstr "مقبول"
+
+msgid "Account created"
+msgstr "تم إنشاء الحساب"
+
+msgid "All paid {plural}"
+msgstr "كل {plural} المدفوعة"
+
+msgid "All {plural}"
+msgstr "كل {plural}"
+
+msgid "Already enrolled"
+msgstr "مسجّل مسبقًا"
+
+msgid "Arabic"
+msgstr "العربية"
+
+msgid "Breadcrumb"
+msgstr "مسار التنقل"
+
+msgid "Browse {plural}"
+msgstr "تصفح {plural}"
+
+msgid "Buyer"
+msgstr "المشتري"
+
+msgid "Certificate ready: {program}"
+msgstr "الشهادة جاهزة: {program}"
+
+msgid "Change photo"
+msgstr "تغيير الصورة"
+
+msgid "Check these, they do not look like an e-mail address or a username: %(names)s"
+msgstr "تحقق منها؛ لا تبدو كبريد أو اسم مستخدم: %(names)s"
+
+msgid "Chinese"
+msgstr "الصينية"
+
+msgid "Clear all"
+msgstr "مسح الكل"
+
+msgid "Copied"
+msgstr "تم النسخ"
+
+msgid "Copy link"
+msgstr "نسخ الرابط"
+
+msgid "Could not accept invitation"
+msgstr "تعذّر قبول الدعوة"
+
+msgid "Could not copy the link. Copy it from the address bar."
+msgstr "تعذّر نسخ الرابط. انسخه من شريط العنوان."
+
+msgid "Could not delete the {singular}."
+msgstr "تعذّر حذف الـ {singular}."
+
+msgid "Could not load invitations."
+msgstr "تعذّر تحميل الدعوات."
+
+msgid "Could not load {plural}."
+msgstr "تعذّر تحميل {plural}."
+
+msgid "Could not save the {singular}."
+msgstr "تعذّر حفظ الـ {singular}."
+
+msgid "Could not send invitation."
+msgstr "تعذّر إرسال الدعوة."
+
+msgid "Courses in this {singular}"
+msgstr "الدورات في هذا الـ {singular}"
+
+msgid "Create steps"
+msgstr "خطوات الإنشاء"
+
+msgid "Create {singular}"
+msgstr "إنشاء {singular}"
+
+msgid "Discount %"
+msgstr "نسبة الخصم %"
+
+msgid "Done"
+msgstr "تم"
+
+msgid "Download sample CSV"
+msgstr "تنزيل CSV نموذجي"
+
+msgid "Edit {singular}"
+msgstr "تعديل {singular}"
+
+msgid "Editing in:"
+msgstr "التحرير بلغة:"
+
+msgid "Email addresses"
+msgstr "عناوين البريد"
+
+msgid "Enrolled in {program}"
+msgstr "مسجّل في {program}"
+
+msgid "Enter English singular and plural."
+msgstr "أدخل المفرد والجمع بالإنجليزية."
+
+msgid "Enter a discount percent between 1 and 100."
+msgstr "أدخل نسبة خصم بين 1 و100."
+
+msgid "Enter a {singular} name."
+msgstr "أدخل اسم الـ {singular}."
+
+msgid "Enter the word in each language (EN, AR, ES, HI). When the site language changes, menus, cards, Control Hub, and emails use that language’s name."
+msgstr "أدخل الكلمة بكل لغة (EN, AR, ES, HI). عند تغيّر لغة الموقع تستخدم القوائم والبطاقات وControl Hub والرسائل ذلك الاسم."
+
+msgid "Expired / inactive"
+msgstr "منتهٍ / غير نشط"
+
+msgid "Explore {plural}"
+msgstr "استكشف {plural}"
+
+msgid "Filters"
+msgstr "عوامل التصفية"
+
+msgid "Find your next {singular}"
+msgstr "اعثر على {singular} التالي"
+
+msgid "French"
+msgstr "الفرنسية"
+
+msgid "German"
+msgstr "الألمانية"
+
+msgid "Give them access to this {singular}"
+msgstr "امنحهم وصولًا إلى هذا الـ {singular}"
+
+msgid "Hindi"
+msgstr "الهندية"
+
+msgid "Image too large — max 5MB is accepted."
+msgstr "الصورة كبيرة جدًا — الحد الأقصى 5MB."
+
+msgid "Invitation accepted"
+msgstr "تم قبول الدعوة"
+
+msgid "Invitation already accepted"
+msgstr "الدعوة مقبولة مسبقًا"
+
+msgid "Invitation not found"
+msgstr "الدعوة غير موجودة"
+
+msgid "Invitation: {program}"
+msgstr "دعوة: {program}"
+
+msgid "Invitations"
+msgstr "الدعوات"
+
+msgid "JSON list of instructors: "
+msgstr "قائمة JSON للمدرّسين: "
+
+msgid "Japanese"
+msgstr "اليابانية"
+
+msgid "Korean"
+msgstr "الكورية"
+
+msgid "Leave empty for no expiry. Past dates and times are not allowed."
+msgstr "اتركه فارغًا بلا انتهاء. التواريخ والأوقات الماضية غير مسموحة."
+
+msgid "Link copied to the clipboard."
+msgstr "تم نسخ الرابط إلى الحافظة."
+
+msgid "Loading {plural}…"
+msgstr "جارٍ تحميل {plural}…"
+
+msgid "Most popular {plural}"
+msgstr "أشهر {plural}"
+
+msgid "My {plural}"
+msgstr "{plural} الخاصة بي"
+
+msgid "Naming saved. Updating the page…"
+msgstr "تم حفظ التسمية. جارٍ تحديث الصفحة…"
+
+msgid "No expiry"
+msgstr "بلا انتهاء"
+
+msgid "No filters available yet."
+msgstr "لا عوامل تصفية بعد."
+
+msgid "No invitations yet."
+msgstr "لا دعوات بعد."
+
+msgid "No {plural} yet."
+msgstr "لا {plural} بعد."
+
+msgid "Not started yet"
+msgstr "لم يبدأ بعد"
+
+msgid "One line shown on the {singular} card"
+msgstr "سطر واحد يظهر على بطاقة الـ {singular}"
+
+msgid "Online payment is not available for this {singular} yet."
+msgstr "الدفع عبر الإنترنت غير متاح لهذا الـ {singular} بعد."
+
+msgid "Optional Certificate Manager template used for the program certificate."
+msgstr "قالب اختياري من مدير الشهادات لشهادة البرنامج."
+
+msgid "Optional. Leave empty for no expiry date."
+msgstr "اختياري. اتركه فارغًا بلا تاريخ انتهاء."
+
+msgid "Order Payment Confirmation — {program}"
+msgstr "تأكيد دفع الطلب — {program}"
+
+msgid "Paid {singular} purchases will appear here."
+msgstr "ستظهر مشتريات الـ {singular} المدفوعة هنا."
+
+msgid "PayPal"
+msgstr "PayPal"
+
+msgid "Portuguese"
+msgstr "البرتغالية"
+
+msgid "Preparing PDF…"
+msgstr "جارٍ تجهيز PDF…"
+
+msgid "Published"
+msgstr "منشور"
+
+msgid "Receipt"
+msgstr "الإيصال"
+
+msgid "Recommended 1280×720 (16:9). JPG, PNG, or WebP. Max 5MB."
+msgstr "الموصى به 1280×720 (16:9). JPG أو PNG أو WebP. بحد أقصى 5MB."
+
+msgid "Revenue"
+msgstr "الإيرادات"
+
+msgid "Revoked"
+msgstr "ملغى"
+
+msgid "Save naming"
+msgstr "حفظ التسمية"
+
+msgid "Search by {singular} name"
+msgstr "ابحث باسم الـ {singular}"
+
+msgid "Select at least one {singular}, or choose All {plural}."
+msgstr "حدد {singular} واحدًا على الأقل، أو اختر كل {plural}."
+
+msgid "Select the courses to add to this {singular}."
+msgstr "حدد الدورات لإضافتها إلى هذا الـ {singular}."
+
+msgid "Send invitation"
+msgstr "إرسال الدعوة"
+
+msgid "Shown on the program page about the program certificate."
+msgstr "يظهر في صفحة البرنامج عن شهادة البرنامج."
+
+msgid "Size is acceptable."
+msgstr "الحجم مقبول."
+
+msgid "Size is acceptable. Photo is cropped to a circle on the card."
+msgstr "الحجم مقبول. تُقصّ الصورة إلى دائرة على البطاقة."
+
+msgid "Skipped"
+msgstr "تم التخطي"
+
+msgid "Spanish"
+msgstr "الإسبانية"
+
+msgid "Starts {date}"
+msgstr "يبدأ {date}"
+
+msgid "Take them from a file"
+msgstr "خذهم من ملف"
+
+msgid "Take them out of this {singular}"
+msgstr "أخرجهم من هذا الـ {singular}"
+
+msgid "The PDF could not be made. Please try again."
+msgstr "تعذّر إنشاء PDF. حاول مجددًا."
+
+msgid "The file is too large (2 MB at most)."
+msgstr "الملف كبير جدًا (بحد أقصى 2MB)."
+
+msgid "This invitation link is invalid or has been removed."
+msgstr "رابط الدعوة غير صالح أو تمت إزالته."
+
+msgid "Unenrolled from {program}"
+msgstr "أُلغي التسجيل من {program}"
+
+msgid "Unpublished"
+msgstr "غير منشور"
+
+msgid "Upload photo"
+msgstr "رفع صورة"
+
+msgid "Uploaded, but a clearer square photo (~400×400) looks better. This size is still accepted."
+msgstr "تم الرفع، لكن صورة مربعة أوضح (~400×400) أفضل. هذا الحجم مقبول أيضًا."
+
+msgid "Uploaded, but a larger image looks better. Recommended 1280×720 (16:9). This size is still accepted."
+msgstr "تم الرفع، لكن صورة أكبر أفضل. الموصى به 1280×720 (16:9). هذا الحجم مقبول أيضًا."
+
+msgid "Use JPG, PNG, or WebP."
+msgstr "استخدم JPG أو PNG أو WebP."
+
+msgid "Use emails only — one per line, or separated by commas."
+msgstr "استخدم البريد فقط — واحد لكل سطر أو مفصول بفواصل."
+
+msgid "View all {plural}"
+msgstr "عرض كل {plural}"
+
+msgid "What do you call them?"
+msgstr "بماذا تسميها؟"
+
+msgid "What do you call them? (singular)"
+msgstr "بماذا تسميها؟ (مفرد)"
+
+msgid "What is naming?"
+msgstr "ما هي التسمية؟"
+
+msgid "What learners earn when they finish"
+msgstr "ما يكسبه المتعلّمون عند الإتمام"
+
+msgid "You are already enrolled in {program}."
+msgstr "أنت مسجّل مسبقًا في {program}."
+
+msgid "You are enrolled in {program}. Open your progress to start learning."
+msgstr "أنت مسجّل في {program}. افتح تقدّمك لبدء التعلّم."
+
+msgid "e.g. FLAT50"
+msgstr "مثل FLAT50"
+
+msgid "learner(s)"
+msgstr "متعلّم(ون)"
+
+msgid "v1: all program courses are mandatory for the program certificate."
+msgstr "v1: كل دورات البرنامج إلزامية لشهادة البرنامج."
+
+msgid "{name} completed the program {program} on {platform}. "
+msgstr "أكمل {name} البرنامج {program} على {platform}. "
+
+msgid "{name}: {program} certificate"
+msgstr "{name}: شهادة {program}"
+
+msgid "{n} courses"
+msgstr "{n} دورات"
+
+msgid "{program} Certificate | {platform}"
+msgstr "شهادة {program} | {platform}"
+
+msgid "{program} certificate"
+msgstr "شهادة {program}"
+
+msgid "{singular} Management"
+msgstr "إدارة {singular}"
+
+msgid "{singular} Progress"
+msgstr "تقدّم الـ {singular}"
+
+msgid "{singular} invitation"
+msgstr "دعوة الـ {singular}"
+
+msgid "{singular} name"
+msgstr "اسم الـ {singular}"
+
+msgid "{singular} registration"
+msgstr "تسجيل الـ {singular}"

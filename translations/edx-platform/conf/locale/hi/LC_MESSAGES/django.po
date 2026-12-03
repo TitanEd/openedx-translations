@@ -25270,3 +25270,392 @@ msgstr "{email} के लिए {progress}"
 
 msgid "{singular} certificate"
 msgstr "{singular} प्रमाणपत्र"
+
+# Program Manager — complete remaining static strings
+
+msgid "%(count)s repeats are ignored."
+msgstr "%(count)s दोहराव छोड़ दिए गए।"
+
+msgid "%(count)s results"
+msgstr "%(count)s परिणाम"
+
+msgid "(deleted {singular})"
+msgstr "(हटाया गया {singular})"
+
+msgid "0 courses"
+msgstr "0 कोर्स"
+
+msgid "1 course"
+msgstr "1 कोर्स"
+
+msgid "1 repeat is ignored."
+msgstr "1 दोहराव छोड़ दिया गया।"
+
+msgid "A learner"
+msgstr "एक शिक्षार्थी"
+
+msgid "Accepted"
+msgstr "स्वीकृत"
+
+msgid "Account created"
+msgstr "खाता बनाया गया"
+
+msgid "All paid {plural}"
+msgstr "सभी सशुल्क {plural}"
+
+msgid "All {plural}"
+msgstr "सभी {plural}"
+
+msgid "Already enrolled"
+msgstr "पहले से नामांकित"
+
+msgid "Arabic"
+msgstr "अरबी"
+
+msgid "Breadcrumb"
+msgstr "ब्रेडक्रंब"
+
+msgid "Browse {plural}"
+msgstr "{plural} देखें"
+
+msgid "Buyer"
+msgstr "खरीदार"
+
+msgid "Certificate ready: {program}"
+msgstr "प्रमाणपत्र तैयार: {program}"
+
+msgid "Change photo"
+msgstr "फोटो बदलें"
+
+msgid "Check these, they do not look like an e-mail address or a username: %(names)s"
+msgstr "इनकी जाँच करें — ईमेल या यूज़रनेम जैसे नहीं लगते: %(names)s"
+
+msgid "Chinese"
+msgstr "चीनी"
+
+msgid "Clear all"
+msgstr "सभी साफ़ करें"
+
+msgid "Copied"
+msgstr "कॉपी हो गया"
+
+msgid "Copy link"
+msgstr "लिंक कॉपी करें"
+
+msgid "Could not accept invitation"
+msgstr "आमंत्रण स्वीकार नहीं हो सका"
+
+msgid "Could not copy the link. Copy it from the address bar."
+msgstr "लिंक कॉपी नहीं हो सका। एड्रेस बार से कॉपी करें।"
+
+msgid "Could not delete the {singular}."
+msgstr "{singular} हटाया नहीं जा सका।"
+
+msgid "Could not load invitations."
+msgstr "आमंत्रण लोड नहीं हो सके।"
+
+msgid "Could not load {plural}."
+msgstr "{plural} लोड नहीं हो सके।"
+
+msgid "Could not save the {singular}."
+msgstr "{singular} सेव नहीं हो सका।"
+
+msgid "Could not send invitation."
+msgstr "आमंत्रण भेजा नहीं जा सका।"
+
+msgid "Courses in this {singular}"
+msgstr "इस {singular} के कोर्स"
+
+msgid "Create steps"
+msgstr "कदम बनाएँ"
+
+msgid "Create {singular}"
+msgstr "{singular} बनाएँ"
+
+msgid "Discount %"
+msgstr "छूट %"
+
+msgid "Done"
+msgstr "हो गया"
+
+msgid "Download sample CSV"
+msgstr "नमूना CSV डाउनलोड करें"
+
+msgid "Edit {singular}"
+msgstr "{singular} संपादित करें"
+
+msgid "Editing in:"
+msgstr "संपादन भाषा:"
+
+msgid "Email addresses"
+msgstr "ईमेल पते"
+
+msgid "Enrolled in {program}"
+msgstr "{program} में नामांकित"
+
+msgid "Enter English singular and plural."
+msgstr "अंग्रेज़ी एकवचन और बहुवचन दर्ज करें।"
+
+msgid "Enter a discount percent between 1 and 100."
+msgstr "1 से 100 के बीच छूट प्रतिशत दर्ज करें।"
+
+msgid "Enter a {singular} name."
+msgstr "{singular} का नाम दर्ज करें।"
+
+msgid "Enter the word in each language (EN, AR, ES, HI). When the site language changes, menus, cards, Control Hub, and emails use that language’s name."
+msgstr "प्रत्येक भाषा में शब्द दर्ज करें (EN, AR, ES, HI)। साइट भाषा बदलने पर मेनू, कार्ड, Control Hub और ईमेल उसी भाषा का नाम उपयोग करते हैं।"
+
+msgid "Expired / inactive"
+msgstr "समाप्त / निष्क्रिय"
+
+msgid "Explore {plural}"
+msgstr "{plural} खोजें"
+
+msgid "Filters"
+msgstr "फ़िल्टर"
+
+msgid "Find your next {singular}"
+msgstr "अपना अगला {singular} खोजें"
+
+msgid "French"
+msgstr "फ़्रेंच"
+
+msgid "German"
+msgstr "जर्मन"
+
+msgid "Give them access to this {singular}"
+msgstr "उन्हें इस {singular} तक पहुँच दें"
+
+msgid "Hindi"
+msgstr "हिन्दी"
+
+msgid "Image too large — max 5MB is accepted."
+msgstr "छवि बहुत बड़ी है — अधिकतम 5MB स्वीकार्य।"
+
+msgid "Invitation accepted"
+msgstr "आमंत्रण स्वीकार किया गया"
+
+msgid "Invitation already accepted"
+msgstr "आमंत्रण पहले ही स्वीकार है"
+
+msgid "Invitation not found"
+msgstr "आमंत्रण नहीं मिला"
+
+msgid "Invitation: {program}"
+msgstr "आमंत्रण: {program}"
+
+msgid "Invitations"
+msgstr "आमंत्रण"
+
+msgid "JSON list of instructors: "
+msgstr "प्रशिक्षकों की JSON सूची: "
+
+msgid "Japanese"
+msgstr "जापानी"
+
+msgid "Korean"
+msgstr "कोरियाई"
+
+msgid "Leave empty for no expiry. Past dates and times are not allowed."
+msgstr "कोई समाप्ति नहीं तो खाली छोड़ें। पिछली तारीख/समय की अनुमति नहीं।"
+
+msgid "Link copied to the clipboard."
+msgstr "लिंक क्लिपबोर्ड पर कॉपी हो गया।"
+
+msgid "Loading {plural}…"
+msgstr "{plural} लोड हो रहे हैं…"
+
+msgid "Most popular {plural}"
+msgstr "सबसे लोकप्रिय {plural}"
+
+msgid "My {plural}"
+msgstr "मेरे {plural}"
+
+msgid "Naming saved. Updating the page…"
+msgstr "नामकरण सेव हो गया। पेज अपडेट हो रहा है…"
+
+msgid "No expiry"
+msgstr "कोई समाप्ति नहीं"
+
+msgid "No filters available yet."
+msgstr "अभी कोई फ़िल्टर उपलब्ध नहीं।"
+
+msgid "No invitations yet."
+msgstr "अभी कोई आमंत्रण नहीं।"
+
+msgid "No {plural} yet."
+msgstr "अभी कोई {plural} नहीं।"
+
+msgid "Not started yet"
+msgstr "अभी शुरू नहीं"
+
+msgid "One line shown on the {singular} card"
+msgstr "{singular} कार्ड पर एक पंक्ति दिखती है"
+
+msgid "Online payment is not available for this {singular} yet."
+msgstr "इस {singular} के लिए ऑनलाइन भुगतान अभी उपलब्ध नहीं।"
+
+msgid "Optional Certificate Manager template used for the program certificate."
+msgstr "प्रोग्राम प्रमाणपत्र के लिए वैकल्पिक Certificate Manager टेम्पलेट।"
+
+msgid "Optional. Leave empty for no expiry date."
+msgstr "वैकल्पिक। कोई समाप्ति तिथि नहीं तो खाली छोड़ें।"
+
+msgid "Order Payment Confirmation — {program}"
+msgstr "ऑर्डर भुगतान पुष्टि — {program}"
+
+msgid "Paid {singular} purchases will appear here."
+msgstr "सशुल्क {singular} खरीदारियाँ यहाँ दिखेंगी।"
+
+msgid "PayPal"
+msgstr "PayPal"
+
+msgid "Portuguese"
+msgstr "पुर्तगाली"
+
+msgid "Preparing PDF…"
+msgstr "PDF तैयार हो रहा है…"
+
+msgid "Published"
+msgstr "प्रकाशित"
+
+msgid "Receipt"
+msgstr "रसीद"
+
+msgid "Recommended 1280×720 (16:9). JPG, PNG, or WebP. Max 5MB."
+msgstr "अनुशंसित 1280×720 (16:9)। JPG, PNG, या WebP। अधिकतम 5MB।"
+
+msgid "Revenue"
+msgstr "राजस्व"
+
+msgid "Revoked"
+msgstr "रद्द"
+
+msgid "Save naming"
+msgstr "नामकरण सेव करें"
+
+msgid "Search by {singular} name"
+msgstr "{singular} नाम से खोजें"
+
+msgid "Select at least one {singular}, or choose All {plural}."
+msgstr "कम से कम एक {singular} चुनें, या सभी {plural} चुनें।"
+
+msgid "Select the courses to add to this {singular}."
+msgstr "इस {singular} में जोड़ने के लिए कोर्स चुनें।"
+
+msgid "Send invitation"
+msgstr "आमंत्रण भेजें"
+
+msgid "Shown on the program page about the program certificate."
+msgstr "प्रोग्राम पेज पर प्रोग्राम प्रमाणपत्र के बारे में दिखाया जाता है।"
+
+msgid "Size is acceptable."
+msgstr "आकार स्वीकार्य है।"
+
+msgid "Size is acceptable. Photo is cropped to a circle on the card."
+msgstr "आकार स्वीकार्य है। कार्ड पर फोटो गोले में क्रॉप होती है।"
+
+msgid "Skipped"
+msgstr "छोड़ा गया"
+
+msgid "Spanish"
+msgstr "स्पेनिश"
+
+msgid "Starts {date}"
+msgstr "{date} से शुरू"
+
+msgid "Take them from a file"
+msgstr "फ़ाइल से लें"
+
+msgid "Take them out of this {singular}"
+msgstr "उन्हें इस {singular} से निकालें"
+
+msgid "The PDF could not be made. Please try again."
+msgstr "PDF नहीं बन सका। फिर कोशिश करें।"
+
+msgid "The file is too large (2 MB at most)."
+msgstr "फ़ाइल बहुत बड़ी है (अधिकतम 2 MB)।"
+
+msgid "This invitation link is invalid or has been removed."
+msgstr "यह आमंत्रण लिंक अमान्य है या हटा दिया गया है।"
+
+msgid "Unenrolled from {program}"
+msgstr "{program} से अन-एनरोल"
+
+msgid "Unpublished"
+msgstr "अप्रकाशित"
+
+msgid "Upload photo"
+msgstr "फोटो अपलोड करें"
+
+msgid "Uploaded, but a clearer square photo (~400×400) looks better. This size is still accepted."
+msgstr "अपलोड हो गया, पर स्पष्ट वर्ग फोटो (~400×400) बेहतर लगती है। यह आकार भी स्वीकार्य है।"
+
+msgid "Uploaded, but a larger image looks better. Recommended 1280×720 (16:9). This size is still accepted."
+msgstr "अपलोड हो गया, पर बड़ी छवि बेहतर लगती है। अनुशंसित 1280×720 (16:9)। यह आकार भी स्वीकार्य है।"
+
+msgid "Use JPG, PNG, or WebP."
+msgstr "JPG, PNG, या WebP उपयोग करें।"
+
+msgid "Use emails only — one per line, or separated by commas."
+msgstr "केवल ईमेल — प्रति पंक्ति एक, या अल्पविराम से अलग।"
+
+msgid "View all {plural}"
+msgstr "सभी {plural} देखें"
+
+msgid "What do you call them?"
+msgstr "आप उन्हें क्या कहते हैं?"
+
+msgid "What do you call them? (singular)"
+msgstr "आप उन्हें क्या कहते हैं? (एकवचन)"
+
+msgid "What is naming?"
+msgstr "नामकरण क्या है?"
+
+msgid "What learners earn when they finish"
+msgstr "पूरा करने पर शिक्षार्थी क्या पाते हैं"
+
+msgid "You are already enrolled in {program}."
+msgstr "आप पहले से {program} में नामांकित हैं।"
+
+msgid "You are enrolled in {program}. Open your progress to start learning."
+msgstr "आप {program} में नामांकित हैं। सीखना शुरू करने के लिए प्रगति खोलें।"
+
+msgid "e.g. FLAT50"
+msgstr "जैसे FLAT50"
+
+msgid "learner(s)"
+msgstr "शिक्षार्थी"
+
+msgid "v1: all program courses are mandatory for the program certificate."
+msgstr "v1: प्रोग्राम प्रमाणपत्र के लिए सभी प्रोग्राम कोर्स अनिवार्य हैं।"
+
+msgid "{name} completed the program {program} on {platform}. "
+msgstr "{name} ने {platform} पर प्रोग्राम {program} पूरा किया। "
+
+msgid "{name}: {program} certificate"
+msgstr "{name}: {program} प्रमाणपत्र"
+
+msgid "{n} courses"
+msgstr "{n} कोर्स"
+
+msgid "{program} Certificate | {platform}"
+msgstr "{program} प्रमाणपत्र | {platform}"
+
+msgid "{program} certificate"
+msgstr "{program} प्रमाणपत्र"
+
+msgid "{singular} Management"
+msgstr "{singular} प्रबंधन"
+
+msgid "{singular} Progress"
+msgstr "{singular} प्रगति"
+
+msgid "{singular} invitation"
+msgstr "{singular} आमंत्रण"
+
+msgid "{singular} name"
+msgstr "{singular} नाम"
+
+msgid "{singular} registration"
+msgstr "{singular} पंजीकरण"
