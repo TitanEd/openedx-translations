@@ -14792,6 +14792,7 @@ msgstr ""
 "साइन इन या रजिस्टर करें, और इस कोर्स में दाखिला लें।"
 
 # ---- TitanEd: platform strings missing from the upstream extraction ----
+
 #: lms/templates/peer_grading/peer_grading.html
 #, python-brace-format
 msgid ""
@@ -24685,3 +24686,991 @@ msgstr "प्रति कोर्स {weeks_to_complete} सप्ताह"
 #: lms/templates/calculator/toggle_calculator.html
 msgid "|| (parallel resistors)"
 msgstr "|| (समानांतर प्रतिरोधक)"
+
+msgid "About this program"
+msgstr "इस प्रोग्राम के बारे में"
+
+msgid "All selected courses are mandatory for the program certificate."
+msgstr "प्रोग्राम प्रमाणपत्र के लिए सभी चयनित कोर्स अनिवार्य हैं।"
+
+msgid "Apply"
+msgstr "लागू करें"
+
+msgid "Avg. progress"
+msgstr "औसत प्रगति"
+
+msgid "Browse"
+msgstr "ब्राउज़ करें"
+
+msgid "Browse Programs"
+msgstr "प्रोग्राम देखें"
+
+msgid ""
+"Bundle existing courses into a program. Learners enroll free, paid, or by "
+"invitation, complete every course, then receive a program certificate with "
+"the program name."
+msgstr ""
+"मौजूदा कोर्स को प्रोग्राम में जोड़ें। शिक्षार्थी मुफ़्त, सशुल्क या आमंत्रण "
+"से नामांकन करते हैं, हर कोर्स पूरा करते हैं, फिर प्रोग्राम नाम वाला "
+"प्रमाणपत्र पाते हैं।"
+
+msgid "Buy Now"
+msgstr "अभी खरीदें"
+
+msgid "Certificate information"
+msgstr "प्रमाणपत्र जानकारी"
+
+msgid "Certificate template"
+msgstr "प्रमाणपत्र टेम्पलेट"
+
+msgid "Check out {title}"
+msgstr "{title} देखें"
+
+msgid "Click to change."
+msgstr "बदलने के लिए क्लिक करें।"
+
+msgid "Comma-separated names"
+msgstr "अल्पविराम से अलग नाम"
+
+msgid "Complete every course in a program to earn a program certificate."
+msgstr "प्रोग्राम प्रमाणपत्र पाने के लिए प्रोग्राम का हर कोर्स पूरा करें।"
+
+msgid "Complete every course to earn the program certificate."
+msgstr "प्रोग्राम प्रमाणपत्र पाने के लिए हर कोर्स पूरा करें।"
+
+msgid "Continue Program"
+msgstr "प्रोग्राम जारी रखें"
+
+msgid "Could not add this program to your cart."
+msgstr "यह प्रोग्राम आपके कार्ट में नहीं जोड़ा जा सका।"
+
+msgid "Could not enroll."
+msgstr "नामांकन नहीं हो सका।"
+
+msgid "Could not load learners."
+msgstr "शिक्षार्थी लोड नहीं हो सके।"
+
+msgid "Could not load programs."
+msgstr "प्रोग्राम लोड नहीं हो सके।"
+
+msgid "Could not load progress."
+msgstr "प्रगति लोड नहीं हो सकी।"
+
+msgid "Could not load your programs. Try again."
+msgstr "आपके प्रोग्राम लोड नहीं हो सके। फिर कोशिश करें।"
+
+msgid "Could not save the program."
+msgstr "प्रोग्राम सहेजा नहीं जा सका।"
+
+msgid "Course completion"
+msgstr "कोर्स पूर्णता"
+
+msgid "Courses in this program"
+msgstr "इस प्रोग्राम के कोर्स"
+
+msgid "Cover image"
+msgstr "कवर छवि"
+
+msgid "Create program"
+msgstr "प्रोग्राम बनाएँ"
+
+msgid "Edit program"
+msgstr "प्रोग्राम संपादित करें"
+
+msgid "Enrolled"
+msgstr "नामांकित"
+
+msgid "Enrolled."
+msgstr "नामांकन हो गया।"
+
+msgid "Enrollment in this program is by invitation only"
+msgstr "इस प्रोग्राम में नामांकन केवल आमंत्रण से है"
+
+msgid "Enrollment type"
+msgstr "नामांकन प्रकार"
+
+msgid "Enter a program name."
+msgstr "प्रोग्राम का नाम दर्ज करें।"
+
+msgid "For example: Data Science Pathway"
+msgstr "उदाहरण: डेटा साइंस पाथवे"
+
+msgid "Invitation only"
+msgstr "केवल आमंत्रण"
+
+msgid "Learners in this program and how many courses they have completed."
+msgstr "इस प्रोग्राम के शिक्षार्थी और उन्होंने कितने कोर्स पूरे किए।"
+
+msgid ""
+"Learners see a sample of this template on the program page. Different "
+"programs can use different templates."
+msgstr ""
+"शिक्षार्थी प्रोग्राम पेज पर इस टेम्पलेट का नमूना देखते हैं। अलग प्रोग्राम "
+"अलग टेम्पलेट उपयोग कर सकते हैं।"
+
+msgid "Learning"
+msgstr "सीखना"
+
+msgid "Loading learners…"
+msgstr "शिक्षार्थी लोड हो रहे हैं…"
+
+msgid "Loading programs…"
+msgstr "प्रोग्राम लोड हो रहे हैं…"
+
+msgid "Loading…"
+msgstr "लोड हो रहा है…"
+
+msgid "My Programs"
+msgstr "मेरे प्रोग्राम"
+
+msgid "Name, username or email"
+msgstr "नाम, उपयोगकर्ता नाम या ईमेल"
+
+msgid "No learners enrolled in this program yet."
+msgstr "इस प्रोग्राम में अभी कोई शिक्षार्थी नामांकित नहीं है।"
+
+msgid "No overview available yet."
+msgstr "अभी कोई अवलोकन उपलब्ध नहीं है।"
+
+msgid "No preview available for this template yet."
+msgstr "इस टेम्पलेट का पूर्वावलोकन अभी उपलब्ध नहीं है।"
+
+msgid "No programs published yet."
+msgstr "अभी कोई प्रोग्राम प्रकाशित नहीं है।"
+
+msgid "No programs yet."
+msgstr "अभी कोई प्रोग्राम नहीं है।"
+
+msgid "No published courses in the catalogue yet."
+msgstr "कैटलॉग में अभी कोई प्रकाशित कोर्स नहीं है।"
+
+msgid "One line shown on the program card"
+msgstr "प्रोग्राम कार्ड पर दिखाई देने वाली एक पंक्ति"
+
+msgid "Online payment is not available for this program yet."
+msgstr "इस प्रोग्राम के लिए ऑनलाइन भुगतान अभी उपलब्ध नहीं है।"
+
+msgid "Open progress"
+msgstr "प्रगति खोलें"
+
+msgid "Optional, e.g. SAVE20"
+msgstr "वैकल्पिक, जैसे SAVE20"
+
+msgid "Overall progress"
+msgstr "कुल प्रगति"
+
+msgid "Program"
+msgstr "प्रोग्राम"
+
+msgid "Program Management"
+msgstr "प्रोग्राम प्रबंधन"
+
+msgid "Program Progress"
+msgstr "प्रोग्राम प्रगति"
+
+msgid "Program Progress for {email}"
+msgstr "{email} की प्रोग्राम प्रगति"
+
+msgid "Program cover"
+msgstr "प्रोग्राम कवर"
+
+msgid ""
+"Programs you are enrolled in. Open a program to see its courses and your "
+"progress."
+msgstr ""
+"वे प्रोग्राम जिनमें आप नामांकित हैं। कोर्स और प्रगति देखने के लिए प्रोग्राम "
+"खोलें।"
+
+msgid "Progress: {percent}%"
+msgstr "प्रगति: {percent}%"
+
+msgid "Promo code"
+msgstr "प्रोमो कोड"
+
+msgid "Promo discount %"
+msgstr "प्रोमो छूट %"
+
+msgid "Public page"
+msgstr "सार्वजनिक पेज"
+
+msgid "Sample of the certificate you earn for this program ({template})."
+msgstr "इस प्रोग्राम ({template}) के लिए मिलने वाले प्रमाणपत्र का नमूना।"
+
+msgid "Sample of the certificate you earn when you complete this program."
+msgstr "यह प्रोग्राम पूरा करने पर मिलने वाले प्रमाणपत्र का नमूना।"
+
+msgid "Sample program certificate"
+msgstr "नमूना प्रोग्राम प्रमाणपत्र"
+
+msgid "Save program"
+msgstr "प्रोग्राम सहेजें"
+
+msgid ""
+"See who is enrolled, overall progress, and per-course completion. Open a "
+"learner’s study page to review the same pathway they see."
+msgstr ""
+"कौन नामांकित है, कुल प्रगति और प्रति-कोर्स पूर्णता देखें। शिक्षार्थी का "
+"अध्ययन पेज खोलकर वही पथ देखें जो उन्हें दिखता है।"
+
+msgid "Select at least one course."
+msgstr "कम से कम एक कोर्स चुनें।"
+
+
+msgid "Estimate only — convert to see an approximate price in your currency. Checkout charges in the program currency."
+msgstr "केवल अनुमान — अपनी मुद्रा में लगभग कीमत देखने के लिए बदलें। भुगतान प्रोग्राम की मुद्रा में लिया जाता है।"
+
+msgid "About currency conversion"
+msgstr "मुद्रा रूपांतरण के बारे में"
+
+msgid "Prices in other currencies are a preview. You pay in the program currency."
+msgstr "अन्य मुद्राओं में कीमतें केवल पूर्वावलोकन हैं। भुगतान प्रोग्राम की मुद्रा में होगा।"
+
+msgid "Other currencies are estimates only."
+msgstr "अन्य मुद्राएँ केवल अनुमान हैं।"
+
+msgid "Currency preview only — payment is in the program currency."
+msgstr "मुद्रा पूर्वावलोकन केवल — भुगतान प्रोग्राम की मुद्रा में होगा।"
+msgid "Selected currency"
+msgstr "चयनित मुद्रा"
+
+msgid "Share by email"
+msgstr "ईमेल से साझा करें"
+
+msgid "Share on X (Twitter)"
+msgstr "X (Twitter) पर साझा करें"
+
+msgid "Short description"
+msgstr "संक्षिप्त विवरण"
+
+msgid "Shown on the home page and program cards. JPG or PNG, max 5MB."
+msgstr "होम पेज और प्रोग्राम कार्ड पर दिखती है। JPG या PNG, अधिकतम 5MB।"
+
+msgid "Sign in to enroll"
+msgstr "नामांकन के लिए साइन इन करें"
+
+msgid "Study page"
+msgstr "अध्ययन पेज"
+
+msgid "Take a look at {title}"
+msgstr "{title} पर एक नज़र डालें"
+
+msgid "This program has no courses yet."
+msgstr "इस प्रोग्राम में अभी कोई कोर्स नहीं है।"
+
+msgid "This promo code is not valid."
+msgstr "यह प्रोमो कोड मान्य नहीं है।"
+
+msgid "USD reference rate"
+msgstr "USD संदर्भ दर"
+
+msgid "Use default / none"
+msgstr "डिफ़ॉल्ट / कोई नहीं"
+
+msgid "View Progress"
+msgstr "प्रगति देखें"
+
+msgid "View course about page"
+msgstr "कोर्स परिचय पेज देखें"
+
+msgid "View in Cart"
+msgstr "कार्ट में देखें"
+
+msgid "View progress"
+msgstr "प्रगति देखें"
+
+msgid "What learners will achieve in this program"
+msgstr "इस प्रोग्राम में शिक्षार्थी क्या हासिल करेंगे"
+
+msgid "You are enrolled"
+msgstr "आप नामांकित हैं"
+
+msgid "You are not enrolled in any programs yet."
+msgstr "आप अभी किसी प्रोग्राम में नामांकित नहीं हैं।"
+
+msgid "{count} course"
+msgid_plural "{count} courses"
+msgstr[0] "{count} कोर्स"
+msgstr[1] "{count} कोर्स"
+
+msgid "{done} of {total} course complete"
+msgid_plural "{done} of {total} courses complete"
+msgstr[0] "{total} में से {done} कोर्स पूरा"
+msgstr[1] "{total} में से {done} कोर्स पूरे"
+
+msgid "{title} — {url}"
+msgstr "{title} — {url}"
+
+# Program Manager — latest UI copy (static strings)
+
+msgid "See who is enrolled and how many courses each learner has finished."
+msgstr "देखें कौन नामांकित है और प्रत्येक शिक्षार्थी ने कितने कोर्स पूरे किए हैं।"
+
+msgid "Create promo codes that discount paid {plural} at checkout."
+msgstr "चेकआउट पर सशुल्क {plural} के लिए छूट वाले प्रोमो कोड बनाएँ।"
+
+msgid "See who bought a {singular}, what they paid, and their billing details."
+msgstr "देखें किसने {singular} खरीदा, कितना भुगतान किया, और बिलिंग विवरण।"
+
+msgid "A sample appears on the program page."
+msgstr "एक नमूना प्रोग्राम पेज पर दिखता है।"
+
+msgid "Build your own in Certificate Manager"
+msgstr "Certificate Manager में अपना बनाएँ"
+
+msgid "Free for everyone. After you save, enroll people by email below."
+msgstr "सभी के लिए निःशुल्क। सेव करने के बाद नीचे ईमेल से लोगों को नामांकित करें।"
+
+msgid "Learners pay your price. After you save, you can also enroll by email."
+msgstr "शिक्षार्थी आपकी कीमत चुकाते हैं। सेव के बाद ईमेल से भी नामांकन कर सकते हैं।"
+
+msgid "Invite only. After you save, enroll people by email below."
+msgstr "केवल आमंत्रण। सेव के बाद नीचे ईमेल से लोगों को नामांकित करें।"
+
+msgid "Existing users enroll right away. New emails get an account and a password email."
+msgstr "मौजूदा उपयोगकर्ता तुरंत नामांकित होते हैं। नए ईमेल पर खाता और पासवर्ड ईमेल मिलता है।"
+
+msgid "Add each person with a name, short bio, and photo for “Meet your instructors.”"
+msgstr "प्रत्येक व्यक्ति का नाम, संक्षिप्त परिचय और फोटो जोड़ें — “अपने प्रशिक्षकों से मिलें” के लिए।"
+
+msgid "See who is enrolled and how far they have progressed through each course."
+msgstr "देखें कौन नामांकित है और प्रत्येक कोर्स में उनकी प्रगति कितनी है।"
+
+msgid "Review every enroll and unenroll batch for this {singular}."
+msgstr "इस {singular} के हर नामांकन/निरस्तीकरण बैच की समीक्षा करें।"
+
+msgid "Combine courses into a {singular}. Learners join free, paid, or by invite — and earn a certificate when they finish."
+msgstr "कोर्स को एक {singular} में जोड़ें। शिक्षार्थी निःशुल्क, सशुल्क या आमंत्रण से जुड़ें — और पूरा करने पर प्रमाणपत्र पाएँ।"
+
+msgid "Save & apply"
+msgstr "सेव करें और लागू करें"
+
+msgid "This {singular} is already live. Use Save & apply on any step — it stays published."
+msgstr "यह {singular} पहले से लाइव है। किसी भी चरण पर «सेव करें और लागू करें» उपयोग करें — यह प्रकाशित रहता है।"
+
+msgid "Use Save draft anytime to keep working later. Finish with Save on the last step to publish."
+msgstr "बाद में काम जारी रखने के लिए कभी भी ड्राफ्ट सेव करें। प्रकाशित करने के लिए अंतिम चरण पर सेव करें।"
+
+msgid "Live Preview"
+msgstr "लाइव पूर्वावलोकन"
+
+msgid "Batch history"
+msgstr "बैच इतिहास"
+
+msgid "No batches yet. Results show here after you enroll or unenroll."
+msgstr "अभी कोई बैच नहीं। नामांकन या निरस्तीकरण के बाद परिणाम यहाँ दिखेंगे।"
+
+msgid "Valid until must be a future date and time."
+msgstr "«Valid until» भविष्य की तारीख और समय होना चाहिए।"
+
+msgid "Opens {date}"
+msgstr "{date} को खुलेगा"
+
+msgid "Save draft"
+msgstr "ड्राफ्ट सेव करें"
+
+msgid "Save & publish"
+msgstr "सेव करें और प्रकाशित करें"
+
+# Program Manager — remaining static UI strings
+
+msgid "1 program"
+msgstr "1 प्रोग्राम"
+
+msgid "16:9 preview"
+msgstr "16:9 पूर्वावलोकन"
+
+msgid "Add instructor"
+msgstr "प्रशिक्षक जोड़ें"
+
+msgid "All Programs"
+msgstr "सभी प्रोग्राम"
+
+msgid "Batch failed."
+msgstr "बैच विफल।"
+
+msgid "Category and Instructors details"
+msgstr "श्रेणी और प्रशिक्षक विवरण"
+
+msgid "Certificate preview title:"
+msgstr "प्रमाणपत्र पूर्वावलोकन शीर्षक:"
+
+msgid "Choose one or more {plural}. The same promo code will apply to each selected {singular}."
+msgstr "एक या अधिक {plural} चुनें। वही प्रोमो कोड प्रत्येक चुने गए {singular} पर लागू होगा।"
+
+msgid "Copy invite link"
+msgstr "आमंत्रण लिंक कॉपी करें"
+
+msgid "Could not load coupons."
+msgstr "कूपन लोड नहीं हो सके।"
+
+msgid "Could not remove the coupon."
+msgstr "कूपन हटाया नहीं जा सका।"
+
+msgid "Could not save the coupon."
+msgstr "कूपन सेव नहीं हो सका।"
+
+msgid "Coupons"
+msgstr "कूपन"
+
+msgid "Create coupon"
+msgstr "कूपन बनाएँ"
+
+msgid "Currency comes from Ecommerce Configuration for the whole site (courses and programs)."
+msgstr "मुद्रा पूरी साइट के Ecommerce Configuration से आती है (कोर्स और प्रोग्राम)।"
+
+msgid "Delete this {singular}? All enrolled learners will be removed, lose their certificates, and be unenrolled from its courses (unless those courses are in another {singular} they still belong to). This cannot be undone."
+msgstr "यह {singular} हटाएँ? सभी नामांकित शिक्षार्थी हट जाएँगे, उनके प्रमाणपत्र चले जाएँगे, और इसके कोर्स से अन-एनरोल होंगे (जब तक वे कोर्स किसी अन्य {singular} में न हों)। यह वापस नहीं होगा।"
+
+msgid "Download Certificate"
+msgstr "प्रमाणपत्र डाउनलोड करें"
+
+msgid "Download or share your certificate:"
+msgstr "अपना प्रमाणपत्र डाउनलोड या साझा करें:"
+
+msgid "Edit coupon"
+msgstr "कूपन संपादित करें"
+
+msgid "Enroll %(count)s people"
+msgstr "%(count)s लोगों को नामांकित करें"
+
+msgid "Enroll 1 person"
+msgstr "1 व्यक्ति को नामांकित करें"
+
+msgid "Enroll or unenroll people"
+msgstr "लोगों को नामांकित या अन-एनरोल करें"
+
+msgid "Enrollment in this {singular} is by invitation only"
+msgstr "इस {singular} में नामांकन केवल आमंत्रण से है"
+
+msgid "Enter a promo code name."
+msgstr "प्रोमो कोड नाम दर्ज करें।"
+
+msgid "Existing coupons"
+msgstr "मौजूदा कूपन"
+
+msgid "Instructor photo: square works best (about 400×400). JPG, PNG, or WebP. Max 5MB. Cropped to a circle."
+msgstr "प्रशिक्षक फोटो: वर्ग सबसे अच्छा (लगभग 400×400)। JPG, PNG, या WebP। अधिकतम 5MB। गोले में क्रॉप।"
+
+msgid "Invite by email"
+msgstr "ईमेल से आमंत्रित करें"
+
+msgid "Loading coupons…"
+msgstr "कूपन लोड हो रहे हैं…"
+
+msgid "No coupon"
+msgstr "कोई कूपन नहीं"
+
+msgid "No coupon found"
+msgstr "कोई कूपन नहीं मिला"
+
+msgid "No coupons yet."
+msgstr "अभी कोई कूपन नहीं।"
+
+msgid "No learners enrolled in this {singular} yet."
+msgstr "इस {singular} में अभी कोई शिक्षार्थी नामांकित नहीं।"
+
+msgid "No orders yet."
+msgstr "अभी कोई ऑर्डर नहीं।"
+
+msgid "No paid programs yet. Create a paid program first."
+msgstr "अभी कोई सशुल्क प्रोग्राम नहीं। पहले सशुल्क प्रोग्राम बनाएँ।"
+
+msgid "No programs match your filters."
+msgstr "आपके फ़िल्टर से कोई प्रोग्राम मेल नहीं खाता।"
+
+msgid "Orders"
+msgstr "ऑर्डर"
+
+msgid "Program certificate"
+msgstr "प्रोग्राम प्रमाणपत्र"
+
+msgid "Program invitation"
+msgstr "प्रोग्राम आमंत्रण"
+
+msgid "Program name"
+msgstr "प्रोग्राम नाम"
+
+msgid "Program, Degree, Pathway…"
+msgstr "प्रोग्राम, डिग्री, पाथवे…"
+
+msgid "Programs, Degrees, Pathways…"
+msgstr "प्रोग्राम, डिग्रियाँ, पाथवे…"
+
+msgid "Promo code name"
+msgstr "प्रोमो कोड नाम"
+
+msgid "Remove this coupon from the {singular}?"
+msgstr "इस {singular} से यह कूपन हटाएँ?"
+
+msgid "Remove this coupon?"
+msgstr "यह कूपन हटाएँ?"
+
+msgid "Save coupon"
+msgstr "कूपन सेव करें"
+
+msgid "Save the {singular} first, then enroll or unenroll."
+msgstr "पहले {singular} सेव करें, फिर नामांकन या अन-एनरोल करें।"
+
+msgid "Search by buyer, email, {singular}, or order number"
+msgstr "खरीदार, ईमेल, {singular}, या ऑर्डर नंबर से खोजें"
+
+msgid "Search {plural} or filter by category and enrollment type. Complete every mandatory course to earn a {singular} certificate."
+msgstr "{plural} खोजें या श्रेणी और नामांकन प्रकार से फ़िल्टर करें। {singular} प्रमाणपत्र के लिए हर अनिवार्य कोर्स पूरा करें।"
+
+msgid "Select at least one course before publishing."
+msgstr "प्रकाशित करने से पहले कम से कम एक कोर्स चुनें।"
+
+msgid "Set the promo code, discount, and which paid {plural} it applies to."
+msgstr "प्रोमो कोड, छूट, और किन सशुल्क {plural} पर लागू होगा सेट करें।"
+
+msgid "Short description / title"
+msgstr "संक्षिप्त विवरण / शीर्षक"
+
+msgid "Short description appears here."
+msgstr "संक्षिप्त विवरण यहाँ दिखता है।"
+
+msgid "This page is the proof: anyone with its address can check that {platform_name} issued this certificate."
+msgstr "यह पेज प्रमाण है: जिसका पता हो वह जाँच सकता है कि {platform_name} ने यह प्रमाणपत्र जारी किया।"
+
+msgid "Unenroll %(count)s people"
+msgstr "%(count)s लोगों को अन-एनरोल करें"
+
+msgid "Unenroll 1 person"
+msgstr "1 व्यक्ति को अन-एनरोल करें"
+
+msgid "Update coupon"
+msgstr "कूपन अपडेट करें"
+
+msgid "Update this promo code, then save. Changes apply right away."
+msgstr "यह प्रोमो कोड अपडेट करें, फिर सेव करें। बदलाव तुरंत लागू होते हैं।"
+
+msgid "View certificate"
+msgstr "प्रमाणपत्र देखें"
+
+msgid "You are editing an existing coupon."
+msgstr "आप एक मौजूदा कूपन संपादित कर रहे हैं।"
+
+msgid "You are editing coupon"
+msgstr "आप कूपन संपादित कर रहे हैं"
+
+msgid "You are enrolled — content unlocks on the start date."
+msgstr "आप नामांकित हैं — सामग्री प्रारंभ तिथि पर खुलेगी।"
+
+msgid "Your certificate has been downloaded."
+msgstr "आपका प्रमाणपत्र डाउनलोड हो गया।"
+
+msgid "{count} programs"
+msgstr "{count} प्रोग्राम"
+
+msgid "{plural_cap} you are enrolled in. Open a {singular} to see its courses and your progress."
+msgstr "जिन {plural_cap} में आप नामांकित हैं। कोर्स और प्रगति देखने के लिए एक {singular} खोलें।"
+
+msgid "{progress} for {email}"
+msgstr "{email} के लिए {progress}"
+
+msgid "{singular} certificate"
+msgstr "{singular} प्रमाणपत्र"
+
+# Program Manager — complete remaining static strings
+
+msgid "%(count)s repeats are ignored."
+msgstr "%(count)s दोहराव छोड़ दिए गए।"
+
+msgid "%(count)s results"
+msgstr "%(count)s परिणाम"
+
+msgid "(deleted {singular})"
+msgstr "(हटाया गया {singular})"
+
+msgid "0 courses"
+msgstr "0 कोर्स"
+
+msgid "1 course"
+msgstr "1 कोर्स"
+
+msgid "1 repeat is ignored."
+msgstr "1 दोहराव छोड़ दिया गया।"
+
+msgid "A learner"
+msgstr "एक शिक्षार्थी"
+
+msgid "Accepted"
+msgstr "स्वीकृत"
+
+msgid "Account created"
+msgstr "खाता बनाया गया"
+
+msgid "All paid {plural}"
+msgstr "सभी सशुल्क {plural}"
+
+msgid "All {plural}"
+msgstr "सभी {plural}"
+
+msgid "Already enrolled"
+msgstr "पहले से नामांकित"
+
+msgid "Arabic"
+msgstr "अरबी"
+
+msgid "Breadcrumb"
+msgstr "ब्रेडक्रंब"
+
+msgid "Browse {plural}"
+msgstr "{plural} देखें"
+
+msgid "Buyer"
+msgstr "खरीदार"
+
+msgid "Certificate ready: {program}"
+msgstr "प्रमाणपत्र तैयार: {program}"
+
+msgid "Change photo"
+msgstr "फोटो बदलें"
+
+msgid "Check these, they do not look like an e-mail address or a username: %(names)s"
+msgstr "इनकी जाँच करें — ईमेल या यूज़रनेम जैसे नहीं लगते: %(names)s"
+
+msgid "Chinese"
+msgstr "चीनी"
+
+msgid "Clear all"
+msgstr "सभी साफ़ करें"
+
+msgid "Copied"
+msgstr "कॉपी हो गया"
+
+msgid "Copy link"
+msgstr "लिंक कॉपी करें"
+
+msgid "Could not accept invitation"
+msgstr "आमंत्रण स्वीकार नहीं हो सका"
+
+msgid "Could not copy the link. Copy it from the address bar."
+msgstr "लिंक कॉपी नहीं हो सका। एड्रेस बार से कॉपी करें।"
+
+msgid "Could not delete the {singular}."
+msgstr "{singular} हटाया नहीं जा सका।"
+
+msgid "Could not load invitations."
+msgstr "आमंत्रण लोड नहीं हो सके।"
+
+msgid "Could not load {plural}."
+msgstr "{plural} लोड नहीं हो सके।"
+
+msgid "Could not save the {singular}."
+msgstr "{singular} सेव नहीं हो सका।"
+
+msgid "Could not send invitation."
+msgstr "आमंत्रण भेजा नहीं जा सका।"
+
+msgid "Courses in this {singular}"
+msgstr "इस {singular} के कोर्स"
+
+msgid "Create steps"
+msgstr "कदम बनाएँ"
+
+msgid "Create {singular}"
+msgstr "{singular} बनाएँ"
+
+msgid "Discount %"
+msgstr "छूट %"
+
+msgid "Done"
+msgstr "हो गया"
+
+msgid "Download sample CSV"
+msgstr "नमूना CSV डाउनलोड करें"
+
+msgid "Edit {singular}"
+msgstr "{singular} संपादित करें"
+
+msgid "Editing in:"
+msgstr "संपादन भाषा:"
+
+msgid "Email addresses"
+msgstr "ईमेल पते"
+
+msgid "Enrolled in {program}"
+msgstr "{program} में नामांकित"
+
+msgid "Enter English singular and plural."
+msgstr "अंग्रेज़ी एकवचन और बहुवचन दर्ज करें।"
+
+msgid "Enter a discount percent between 1 and 100."
+msgstr "1 से 100 के बीच छूट प्रतिशत दर्ज करें।"
+
+msgid "Enter a {singular} name."
+msgstr "{singular} का नाम दर्ज करें।"
+
+msgid "Enter the word in each language (EN, AR, ES, HI). When the site language changes, menus, cards, Control Hub, and emails use that language’s name."
+msgstr "प्रत्येक भाषा में शब्द दर्ज करें (EN, AR, ES, HI)। साइट भाषा बदलने पर मेनू, कार्ड, Control Hub और ईमेल उसी भाषा का नाम उपयोग करते हैं।"
+
+msgid "Expired / inactive"
+msgstr "समाप्त / निष्क्रिय"
+
+msgid "Explore {plural}"
+msgstr "{plural} खोजें"
+
+msgid "Filters"
+msgstr "फ़िल्टर"
+
+msgid "Find your next {singular}"
+msgstr "अपना अगला {singular} खोजें"
+
+msgid "French"
+msgstr "फ़्रेंच"
+
+msgid "German"
+msgstr "जर्मन"
+
+msgid "Give them access to this {singular}"
+msgstr "उन्हें इस {singular} तक पहुँच दें"
+
+msgid "Hindi"
+msgstr "हिन्दी"
+
+msgid "Image too large — max 5MB is accepted."
+msgstr "छवि बहुत बड़ी है — अधिकतम 5MB स्वीकार्य।"
+
+msgid "Invitation accepted"
+msgstr "आमंत्रण स्वीकार किया गया"
+
+msgid "Invitation already accepted"
+msgstr "आमंत्रण पहले ही स्वीकार है"
+
+msgid "Invitation not found"
+msgstr "आमंत्रण नहीं मिला"
+
+msgid "Invitation: {program}"
+msgstr "आमंत्रण: {program}"
+
+msgid "Invitations"
+msgstr "आमंत्रण"
+
+msgid "JSON list of instructors: "
+msgstr "प्रशिक्षकों की JSON सूची: "
+
+msgid "Japanese"
+msgstr "जापानी"
+
+msgid "Korean"
+msgstr "कोरियाई"
+
+msgid "Leave empty for no expiry. Past dates and times are not allowed."
+msgstr "कोई समाप्ति नहीं तो खाली छोड़ें। पिछली तारीख/समय की अनुमति नहीं।"
+
+msgid "Link copied to the clipboard."
+msgstr "लिंक क्लिपबोर्ड पर कॉपी हो गया।"
+
+msgid "Loading {plural}…"
+msgstr "{plural} लोड हो रहे हैं…"
+
+msgid "Most popular {plural}"
+msgstr "सबसे लोकप्रिय {plural}"
+
+msgid "My {plural}"
+msgstr "मेरे {plural}"
+
+msgid "Naming saved. Updating the page…"
+msgstr "नामकरण सेव हो गया। पेज अपडेट हो रहा है…"
+
+msgid "No expiry"
+msgstr "कोई समाप्ति नहीं"
+
+msgid "No filters available yet."
+msgstr "अभी कोई फ़िल्टर उपलब्ध नहीं।"
+
+msgid "No invitations yet."
+msgstr "अभी कोई आमंत्रण नहीं।"
+
+msgid "No {plural} yet."
+msgstr "अभी कोई {plural} नहीं।"
+
+msgid "Not started yet"
+msgstr "अभी शुरू नहीं"
+
+msgid "One line shown on the {singular} card"
+msgstr "{singular} कार्ड पर एक पंक्ति दिखती है"
+
+msgid "Online payment is not available for this {singular} yet."
+msgstr "इस {singular} के लिए ऑनलाइन भुगतान अभी उपलब्ध नहीं।"
+
+msgid "Optional Certificate Manager template used for the program certificate."
+msgstr "प्रोग्राम प्रमाणपत्र के लिए वैकल्पिक Certificate Manager टेम्पलेट।"
+
+msgid "Optional. Leave empty for no expiry date."
+msgstr "वैकल्पिक। कोई समाप्ति तिथि नहीं तो खाली छोड़ें।"
+
+msgid "Order Payment Confirmation — {program}"
+msgstr "ऑर्डर भुगतान पुष्टि — {program}"
+
+msgid "Paid {singular} purchases will appear here."
+msgstr "सशुल्क {singular} खरीदारियाँ यहाँ दिखेंगी।"
+
+msgid "PayPal"
+msgstr "PayPal"
+
+msgid "Portuguese"
+msgstr "पुर्तगाली"
+
+msgid "Preparing PDF…"
+msgstr "PDF तैयार हो रहा है…"
+
+msgid "Published"
+msgstr "प्रकाशित"
+
+msgid "Receipt"
+msgstr "रसीद"
+
+msgid "Recommended 1280×720 (16:9). JPG, PNG, or WebP. Max 5MB."
+msgstr "अनुशंसित 1280×720 (16:9)। JPG, PNG, या WebP। अधिकतम 5MB।"
+
+msgid "Revenue"
+msgstr "राजस्व"
+
+msgid "Revoked"
+msgstr "रद्द"
+
+msgid "Save naming"
+msgstr "नामकरण सेव करें"
+
+msgid "Search by {singular} name"
+msgstr "{singular} नाम से खोजें"
+
+msgid "Select at least one {singular}, or choose All {plural}."
+msgstr "कम से कम एक {singular} चुनें, या सभी {plural} चुनें।"
+
+msgid "Select the courses to add to this {singular}."
+msgstr "इस {singular} में जोड़ने के लिए कोर्स चुनें।"
+
+msgid "Send invitation"
+msgstr "आमंत्रण भेजें"
+
+msgid "Shown on the program page about the program certificate."
+msgstr "प्रोग्राम पेज पर प्रोग्राम प्रमाणपत्र के बारे में दिखाया जाता है।"
+
+msgid "Size is acceptable."
+msgstr "आकार स्वीकार्य है।"
+
+msgid "Size is acceptable. Photo is cropped to a circle on the card."
+msgstr "आकार स्वीकार्य है। कार्ड पर फोटो गोले में क्रॉप होती है।"
+
+msgid "Skipped"
+msgstr "छोड़ा गया"
+
+msgid "Spanish"
+msgstr "स्पेनिश"
+
+msgid "Starts {date}"
+msgstr "{date} से शुरू"
+
+msgid "Take them from a file"
+msgstr "फ़ाइल से लें"
+
+msgid "Take them out of this {singular}"
+msgstr "उन्हें इस {singular} से निकालें"
+
+msgid "The PDF could not be made. Please try again."
+msgstr "PDF नहीं बन सका। फिर कोशिश करें।"
+
+msgid "The file is too large (2 MB at most)."
+msgstr "फ़ाइल बहुत बड़ी है (अधिकतम 2 MB)।"
+
+msgid "This invitation link is invalid or has been removed."
+msgstr "यह आमंत्रण लिंक अमान्य है या हटा दिया गया है।"
+
+msgid "Unenrolled from {program}"
+msgstr "{program} से अन-एनरोल"
+
+msgid "Unpublished"
+msgstr "अप्रकाशित"
+
+msgid "Upload photo"
+msgstr "फोटो अपलोड करें"
+
+msgid "Uploaded, but a clearer square photo (~400×400) looks better. This size is still accepted."
+msgstr "अपलोड हो गया, पर स्पष्ट वर्ग फोटो (~400×400) बेहतर लगती है। यह आकार भी स्वीकार्य है।"
+
+msgid "Uploaded, but a larger image looks better. Recommended 1280×720 (16:9). This size is still accepted."
+msgstr "अपलोड हो गया, पर बड़ी छवि बेहतर लगती है। अनुशंसित 1280×720 (16:9)। यह आकार भी स्वीकार्य है।"
+
+msgid "Use JPG, PNG, or WebP."
+msgstr "JPG, PNG, या WebP उपयोग करें।"
+
+msgid "Use emails only — one per line, or separated by commas."
+msgstr "केवल ईमेल — प्रति पंक्ति एक, या अल्पविराम से अलग।"
+
+msgid "View all {plural}"
+msgstr "सभी {plural} देखें"
+
+msgid "What do you call them?"
+msgstr "आप उन्हें क्या कहते हैं?"
+
+msgid "What do you call them? (singular)"
+msgstr "आप उन्हें क्या कहते हैं? (एकवचन)"
+
+msgid "What is naming?"
+msgstr "नामकरण क्या है?"
+
+msgid "What learners earn when they finish"
+msgstr "पूरा करने पर शिक्षार्थी क्या पाते हैं"
+
+msgid "You are already enrolled in {program}."
+msgstr "आप पहले से {program} में नामांकित हैं।"
+
+msgid "You are enrolled in {program}. Open your progress to start learning."
+msgstr "आप {program} में नामांकित हैं। सीखना शुरू करने के लिए प्रगति खोलें।"
+
+msgid "e.g. FLAT50"
+msgstr "जैसे FLAT50"
+
+msgid "learner(s)"
+msgstr "शिक्षार्थी"
+
+msgid "v1: all program courses are mandatory for the program certificate."
+msgstr "v1: प्रोग्राम प्रमाणपत्र के लिए सभी प्रोग्राम कोर्स अनिवार्य हैं।"
+
+msgid "{name} completed the program {program} on {platform}. "
+msgstr "{name} ने {platform} पर प्रोग्राम {program} पूरा किया। "
+
+msgid "{name}: {program} certificate"
+msgstr "{name}: {program} प्रमाणपत्र"
+
+msgid "{n} courses"
+msgstr "{n} कोर्स"
+
+msgid "{program} Certificate | {platform}"
+msgstr "{program} प्रमाणपत्र | {platform}"
+
+msgid "{program} certificate"
+msgstr "{program} प्रमाणपत्र"
+
+msgid "{singular} Management"
+msgstr "{singular} प्रबंधन"
+
+msgid "{singular} Progress"
+msgstr "{singular} प्रगति"
+
+msgid "{singular} invitation"
+msgstr "{singular} आमंत्रण"
+
+msgid "{singular} name"
+msgstr "{singular} नाम"
+
+msgid "{singular} registration"
+msgstr "{singular} पंजीकरण"
+
+# Program Manager — instructor plural
+
+msgid "{count} instructor"
+msgid_plural "{count} instructors"
+msgstr[0] "{count} प्रशिक्षक"
+msgstr[1] "{count} प्रशिक्षक"
+
+# Program Manager — instructor related
+
+msgid "{count} instructors"
+msgstr "{count} प्रशिक्षक"
+
+msgid "Meet your instructors"
+msgstr "अपने प्रशिक्षकों से मिलें"
