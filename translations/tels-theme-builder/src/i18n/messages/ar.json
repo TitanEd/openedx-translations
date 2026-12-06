@@ -755,7 +755,7 @@
   "design-tokens.themes.card.use": "استخدام السمة",
   "design-tokens.themes.card.use.aria": "استخدام السمة {name}",
   "design-tokens.themes.code.applied": "عادت قيم ملفات الرموز للوضعين الفاتح والداكن.",
-  "design-tokens.themes.code.name": "سمة الشيفرة",
+  "design-tokens.themes.code.name": "TitanEd Orbit",
   "design-tokens.themes.code.text": "القيم المكتوبة في ملفات الرموز (paragon/tokens/src)، بدون تغييرات محفوظة.",
   "design-tokens.themes.color.background": "خلفية الصفحة",
   "design-tokens.themes.color.background.help": "خلفية كل صفحة، خلف البطاقات والمحتوى.",

@@ -755,7 +755,7 @@
   "design-tokens.themes.card.use": "थीम उपयोग करें",
   "design-tokens.themes.card.use.aria": "थीम {name} उपयोग करें",
   "design-tokens.themes.code.applied": "लाइट और डार्क के लिए टोकन फ़ाइलों के मान वापस आ गए हैं।",
-  "design-tokens.themes.code.name": "कोड थीम",
+  "design-tokens.themes.code.name": "TitanEd Orbit",
   "design-tokens.themes.code.text": "टोकन फ़ाइलों (paragon/tokens/src) में लिखे मान, बिना सहेजे गए बदलावों के।",
   "design-tokens.themes.color.background": "पेज पृष्ठभूमि",
   "design-tokens.themes.color.background.help": "हर पेज की पृष्ठभूमि, कार्ड और सामग्री के पीछे।",
