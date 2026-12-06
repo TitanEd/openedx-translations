@@ -589,5 +589,7 @@
   "sidebar.my-achievements.title": "मेरी उपलब्धियाँ",
   "sidebar.my-calendar.title": "मेरा कैलेंडर",
   "sidebar.my-meetings.title": "मेरी मीटिंग्स",
-  "tels.header.announcement.close": "घोषणा बंद करें"
+  "tels.header.announcement.close": "घोषणा बंद करें",
+  "instruct.cohorts.addLearnersEmptyMessage": "इस कॉहोर्ट में शिक्षार्थियों को जोड़ने के लिए कम से कम एक ईमेल पता या उपयोगकर्ता नाम दर्ज करें।",
+  "instruct.cohorts.addLearnersRequestFailedMessage": "शिक्षार्थियों को इस कॉहोर्ट में नहीं जोड़ा जा सका। कृपया फिर से प्रयास करें।"
 }

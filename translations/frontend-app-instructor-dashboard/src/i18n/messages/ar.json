@@ -589,5 +589,7 @@
   "sidebar.my-achievements.title": "إنجازاتي",
   "sidebar.my-calendar.title": "تقويمي",
   "sidebar.my-meetings.title": "لقاءاتي",
-  "tels.header.announcement.close": "إغلاق الإعلان"
+  "tels.header.announcement.close": "إغلاق الإعلان",
+  "instruct.cohorts.addLearnersEmptyMessage": "أدخِل عنوان بريد إلكتروني أو اسم مستخدم واحدًا على الأقل لإضافة طلاب إلى هذه الشُعبة.",
+  "instruct.cohorts.addLearnersRequestFailedMessage": "تعذّرت إضافة الطلاب إلى هذه الشُعبة. يُرجى المحاولة مرة أخرى."
 }
