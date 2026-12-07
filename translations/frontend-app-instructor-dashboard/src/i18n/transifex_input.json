@@ -589,5 +589,7 @@
   "sidebar.my-achievements.title": "My Achievements",
   "sidebar.my-calendar.title": "My Calendar",
   "sidebar.my-meetings.title": "My Meetings",
-  "tels.header.announcement.close": "Close announcement"
+  "tels.header.announcement.close": "Close announcement",
+  "instruct.cohorts.addLearnersEmptyMessage": "Enter at least one email address or username to add learners to this cohort.",
+  "instruct.cohorts.addLearnersRequestFailedMessage": "The learners could not be added to this cohort. Please try again."
 }

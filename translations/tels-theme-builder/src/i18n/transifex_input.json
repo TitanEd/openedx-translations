@@ -755,7 +755,7 @@
   "design-tokens.themes.card.use": "Use theme",
   "design-tokens.themes.card.use.aria": "Use the theme {name}",
   "design-tokens.themes.code.applied": "The values of the token files are back for light and dark.",
-  "design-tokens.themes.code.name": "Code theme",
+  "design-tokens.themes.code.name": "TitanEd Orbit",
   "design-tokens.themes.code.text": "The values written in the token files (paragon/tokens/src), without saved changes.",
   "design-tokens.themes.color.background": "Page background",
   "design-tokens.themes.color.background.help": "The background of every page, behind cards and content.",

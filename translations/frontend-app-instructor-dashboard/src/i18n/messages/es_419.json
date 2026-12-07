@@ -589,5 +589,7 @@
   "sidebar.my-achievements.title": "Mis logros",
   "sidebar.my-calendar.title": "Mi calendario",
   "sidebar.my-meetings.title": "Mis reuniones",
-  "tels.header.announcement.close": "Cerrar anuncio"
+  "tels.header.announcement.close": "Cerrar anuncio",
+  "instruct.cohorts.addLearnersEmptyMessage": "Ingresa al menos un correo electrónico o nombre de usuario para agregar estudiantes a esta cohorte.",
+  "instruct.cohorts.addLearnersRequestFailedMessage": "No se pudieron agregar los estudiantes a esta cohorte. Inténtalo de nuevo."
 }
