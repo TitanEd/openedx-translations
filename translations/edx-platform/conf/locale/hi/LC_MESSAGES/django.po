@@ -25674,3 +25674,7 @@ msgstr "{count} प्रशिक्षक"
 
 msgid "Meet your instructors"
 msgstr "अपने प्रशिक्षकों से मिलें"
+
+# Program Manager — explore label
+msgid "Explore More"
+msgstr "और खोजें"

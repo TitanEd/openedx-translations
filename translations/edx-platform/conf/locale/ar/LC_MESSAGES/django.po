@@ -25463,3 +25463,7 @@ msgstr "{count} مدرّسين"
 
 msgid "Meet your instructors"
 msgstr "تعرّف على مدرّبيك"
+
+# Program Manager — explore label
+msgid "Explore More"
+msgstr "استكشف المزيد"
