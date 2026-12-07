@@ -71,5 +71,17 @@
   "sidebar.Assignments.title": "Assignments",
   "profile.custom.layout.sidebar.loading": "Loading navigation",
   "sidebar.my-meetings.title": "My Meetings",
-  "sidebar.my-calendar.title": "My Calendar"
+  "sidebar.my-calendar.title": "My Calendar",
+  "tels.header.theme.switchToDark": "Switch to dark mode",
+  "tels.header.theme.switchToLight": "Switch to light mode",
+  "tels.header.notifications.tab.discussion": "Discussion",
+  "tels.header.notifications.tab.updates": "Updates",
+  "tels.header.notifications.tab.grading": "Grading",
+  "tels.header.notifications.preferences": "Notification preferences",
+  "tels.header.sidebar.toggle": "Toggle sidebar",
+  "tels.header.more": "More",
+  "tels.header.search.label": "Search",
+  "tels.header.search.close": "Close search",
+  "tels.header.announcement.close": "Close announcement",
+  "tels.header.logo.named": "{siteName} logo"
 }

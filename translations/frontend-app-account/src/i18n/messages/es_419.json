@@ -351,5 +351,17 @@
   "tels.account.settings.placeholder.verified.name": "Ingresa tu nombre verificado",
   "tels.account.settings.placeholder.username": "Ingresa un nombre de usuario",
   "tels.account.settings.placeholder.email": "Ingresa tu dirección de correo electrónico",
-  "tels.account.settings.placeholder.social.link": "Ingresa un enlace"
+  "tels.account.settings.placeholder.social.link": "Ingresa un enlace",
+  "tels.header.theme.switchToDark": "Cambiar al modo oscuro",
+  "tels.header.theme.switchToLight": "Cambiar al modo claro",
+  "tels.header.notifications.tab.discussion": "Discusión",
+  "tels.header.notifications.tab.updates": "Novedades",
+  "tels.header.notifications.tab.grading": "Calificación",
+  "tels.header.notifications.preferences": "Preferencias de notificaciones",
+  "tels.header.sidebar.toggle": "Mostrar u ocultar la barra lateral",
+  "tels.header.more": "Más",
+  "tels.header.search.label": "Buscar",
+  "tels.header.search.close": "Cerrar búsqueda",
+  "tels.header.announcement.close": "Cerrar anuncio",
+  "tels.header.logo.named": "Logotipo de {siteName}"
 }

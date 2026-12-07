@@ -76,5 +76,17 @@
   "tels.profile.sociallinks.placeholder": "أدخل رابطًا",
   "tels.profile.bio.placeholder": "أدخل نبذة قصيرة",
   "tels.profile.country.placeholder": "اختر دولة",
-  "tels.profile.preferredlanguage.placeholder": "اختر لغة"
+  "tels.profile.preferredlanguage.placeholder": "اختر لغة",
+  "tels.header.theme.switchToDark": "التبديل إلى الوضع الداكن",
+  "tels.header.theme.switchToLight": "التبديل إلى الوضع الفاتح",
+  "tels.header.notifications.tab.discussion": "النقاش",
+  "tels.header.notifications.tab.updates": "التحديثات",
+  "tels.header.notifications.tab.grading": "التقييم",
+  "tels.header.notifications.preferences": "تفضيلات الإشعارات",
+  "tels.header.sidebar.toggle": "إظهار أو إخفاء القائمة الجانبية",
+  "tels.header.more": "المزيد",
+  "tels.header.search.label": "بحث",
+  "tels.header.search.close": "إغلاق البحث",
+  "tels.header.announcement.close": "إغلاق الإعلان",
+  "tels.header.logo.named": "شعار {siteName}"
 }
