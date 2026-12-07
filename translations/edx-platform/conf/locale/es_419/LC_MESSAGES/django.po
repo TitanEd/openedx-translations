@@ -26213,3 +26213,7 @@ msgstr "{count} instructores"
 
 msgid "Meet your instructors"
 msgstr "Conoce a tus instructores"
+
+# Program Manager — explore label
+msgid "Explore More"
+msgstr "Explora más"
