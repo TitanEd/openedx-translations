@@ -26217,3 +26217,129 @@ msgstr "Conoce a tus instructores"
 # Program Manager — explore label
 msgid "Explore More"
 msgstr "Explora más"
+
+# Orbit MCP — Control Hub connection and history
+
+msgid "All dates"
+msgstr "Todas las fechas"
+
+msgid "Clear"
+msgstr "Limpiar"
+
+msgid "Connect your assistant to this site"
+msgstr "Conecta tu asistente a este sitio"
+
+msgid "Connection URL copied"
+msgstr "URL de conexión copiada"
+
+msgid "Connection key"
+msgstr "Clave de conexión"
+
+msgid "Connection key copied"
+msgstr "Clave de conexión copiada"
+
+msgid "Copy connection URL"
+msgstr ""
+
+msgid "Create connection key"
+msgstr "Crear clave de conexión"
+
+msgid ""
+"Create your own connection key, then paste the connection URL into you"
+"r assistant. Each person uses their own key."
+msgstr ""
+"Crea tu propia clave de conexión y pega la URL de conexión en tu asist"
+"ente. Cada persona usa su propia clave."
+
+msgid "Creating a new key stops the current connection URL. Continue?"
+msgstr "Crear una nueva clave detiene la URL de conexión actual. ¿Continuar?"
+
+msgid "Detail"
+msgstr ""
+
+msgid "Expires"
+msgstr "Vence"
+
+msgid "Name, email, action or detail"
+msgstr "Nombre, correo, acción o detalle"
+
+msgid "Network error. Please check your connection and try again."
+msgstr "Error de red. Revisa tu conexión e inténtalo de nuevo."
+
+msgid "Never expires"
+msgstr ""
+
+msgid "No Orbit MCP activity yet."
+msgstr "Aún no hay actividad de Orbit MCP."
+
+msgid "Nothing matches this search or these dates."
+msgstr "Nada coincide con esta búsqueda o estas fechas."
+
+msgid "Open date range"
+msgstr "Abrir rango de fechas"
+
+msgid "Orbit MCP Connection"
+msgstr ""
+
+msgid "Orbit MCP History"
+msgstr "Historial de Orbit MCP"
+
+msgid "Orbit MCP connection URL"
+msgstr "URL de conexión Orbit MCP"
+
+msgid "Pages of the list"
+msgstr "Páginas de la lista"
+
+msgid "Remove your connection? You can create a new key afterwards."
+msgstr "¿Eliminar tu conexión? Puedes crear una nueva clave después."
+
+msgid "Replace connection key"
+msgstr ""
+
+msgid "Revoke connection key"
+msgstr ""
+
+msgid "Search history"
+msgstr "Buscar historial"
+
+msgid ""
+"See who used Orbit, what they did, and what changed. Newest first. Tim"
+"es are in IST."
+msgstr ""
+"Consulta quién usó Orbit, qué hizo y qué cambió. Lo más reciente prime"
+"ro. Las horas están en IST."
+
+msgid "Site address"
+msgstr "Dirección del sitio"
+
+msgid "The server could not be reached. Check your connection and try again."
+msgstr "No se pudo conectar con el servidor. Revise su conexión e inténtelo de nuevo."
+
+msgid "This address is for this site."
+msgstr "Esta dirección es de este sitio."
+
+msgid "This is the address of this site. Use the connection URL below to connect."
+msgstr ""
+"Esta es la dirección de este sitio. Usa la URL de conexión de abajo pa"
+"ra conectarte."
+
+msgid "What"
+msgstr "Qué"
+
+msgid "When (IST)"
+msgstr ""
+
+msgid "Who"
+msgstr "Quién"
+
+msgid "You do not have a connection yet. Create a key to get your connection URL."
+msgstr "Aún no tienes una conexión. Crea una clave para obtener tu URL de conexión."
+
+msgid "Your connection URL"
+msgstr ""
+
+msgid "Your connection has expired. Create a new key to connect again."
+msgstr "Tu conexión ha caducado. Crea una nueva clave para conectarte de nuevo."
+
+msgid "{first} to {last} of {total}"
+msgstr "{first} a {last} de {total}"

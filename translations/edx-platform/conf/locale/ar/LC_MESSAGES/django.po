@@ -25467,3 +25467,127 @@ msgstr "تعرّف على مدرّبيك"
 # Program Manager — explore label
 msgid "Explore More"
 msgstr "استكشف المزيد"
+
+# Orbit MCP — Control Hub connection and history
+
+msgid "All dates"
+msgstr "كل التواريخ"
+
+msgid "Clear"
+msgstr "مسح"
+
+msgid "Connect your assistant to this site"
+msgstr "اربط مساعدك بهذا الموقع"
+
+msgid "Connection URL copied"
+msgstr "تم نسخ رابط الاتصال"
+
+msgid "Connection key"
+msgstr "مفتاح الاتصال"
+
+msgid "Connection key copied"
+msgstr "تم نسخ مفتاح الاتصال"
+
+msgid "Copy connection URL"
+msgstr ""
+
+msgid "Create connection key"
+msgstr "إنشاء مفتاح اتصال"
+
+msgid ""
+"Create your own connection key, then paste the connection URL into you"
+"r assistant. Each person uses their own key."
+msgstr ""
+"أنشئ مفتاح الاتصال الخاص بك، ثم الصق رابط الاتصال في مساعدك. يستخدم كل"
+" شخص مفتاحه الخاص."
+
+msgid "Creating a new key stops the current connection URL. Continue?"
+msgstr "إنشاء مفتاح جديد يوقف رابط الاتصال الحالي. هل تريد المتابعة؟"
+
+msgid "Detail"
+msgstr ""
+
+msgid "Expires"
+msgstr "ينتهي"
+
+msgid "Name, email, action or detail"
+msgstr "الاسم أو البريد أو الإجراء أو التفاصيل"
+
+msgid "Network error. Please check your connection and try again."
+msgstr "خطأ في الشبكة. يُرجى التحقق من اتصالك والمحاولة مرة أخرى."
+
+msgid "Never expires"
+msgstr ""
+
+msgid "No Orbit MCP activity yet."
+msgstr "لا يوجد نشاط Orbit MCP بعد."
+
+msgid "Nothing matches this search or these dates."
+msgstr "لا يوجد ما يطابق هذا البحث أو هذه التواريخ."
+
+msgid "Open date range"
+msgstr "فتح نطاق التاريخ"
+
+msgid "Orbit MCP Connection"
+msgstr ""
+
+msgid "Orbit MCP History"
+msgstr "سجل Orbit MCP"
+
+msgid "Orbit MCP connection URL"
+msgstr "رابط اتصال Orbit MCP"
+
+msgid "Pages of the list"
+msgstr "صفحات القائمة"
+
+msgid "Remove your connection? You can create a new key afterwards."
+msgstr "هل تريد إزالة اتصالك؟ يمكنك إنشاء مفتاح جديد بعد ذلك."
+
+msgid "Replace connection key"
+msgstr ""
+
+msgid "Revoke connection key"
+msgstr ""
+
+msgid "Search history"
+msgstr "البحث في السجل"
+
+msgid ""
+"See who used Orbit, what they did, and what changed. Newest first. Tim"
+"es are in IST."
+msgstr ""
+"اطلع على من استخدم Orbit وماذا فعل وما الذي تغيّر. الأحدث أولًا. الأوق"
+"ات بتوقيت الهند (IST)."
+
+msgid "Site address"
+msgstr "عنوان الموقع"
+
+msgid "The server could not be reached. Check your connection and try again."
+msgstr "تعذّر الوصول إلى الخادم. تحقق من اتصالك ثم حاول مرة أخرى."
+
+msgid "This address is for this site."
+msgstr "هذا العنوان خاص بهذا الموقع."
+
+msgid "This is the address of this site. Use the connection URL below to connect."
+msgstr "هذا عنوان هذا الموقع. استخدم رابط الاتصال أدناه للاتصال."
+
+msgid "What"
+msgstr "ماذا"
+
+msgid "When (IST)"
+msgstr ""
+
+msgid "Who"
+msgstr "من"
+
+msgid "You do not have a connection yet. Create a key to get your connection URL."
+msgstr "ليس لديك اتصال بعد. أنشئ مفتاحًا للحصول على رابط الاتصال."
+
+msgid "Your connection URL"
+msgstr ""
+
+msgid "Your connection has expired. Create a new key to connect again."
+msgstr "انتهت صلاحية اتصالك. أنشئ مفتاحًا جديدًا للاتصال مرة أخرى."
+
+msgid "{first} to {last} of {total}"
+msgstr "{first} إلى {last} من {total}"
