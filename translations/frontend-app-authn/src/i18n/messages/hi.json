@@ -210,5 +210,6 @@
   "tels.authn.panel.point.pace": "अपनी गति से, किसी भी डिवाइस पर सीखें",
   "tels.authn.panel.point.progress": "अपनी प्रगति और ग्रेड देखें",
   "tels.authn.panel.point.certificates": "प्रमाणपत्र और बैज अर्जित करें",
-  "tels.authn.panel.logo.alt": "{siteName} का लोगो"
+  "tels.authn.panel.logo.alt": "{siteName} का लोगो",
+  "tels.authn.login.tenant.mismatch": "यह खाता किसी दूसरी साइट का है। कृपया उसी साइट पर साइन इन करें।"
 }

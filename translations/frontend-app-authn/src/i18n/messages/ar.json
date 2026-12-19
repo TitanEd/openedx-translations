@@ -210,5 +210,6 @@
   "tels.authn.panel.point.pace": "تعلّم بالسرعة التي تناسبك، على أي جهاز",
   "tels.authn.panel.point.progress": "تابع تقدّمك ودرجاتك",
   "tels.authn.panel.point.certificates": "احصل على الشهادات والأوسمة",
-  "tels.authn.panel.logo.alt": "شعار {siteName}"
+  "tels.authn.panel.logo.alt": "شعار {siteName}",
+  "tels.authn.login.tenant.mismatch": "ينتمي هذا الحساب إلى موقع آخر. يُرجى تسجيل الدخول على ذلك الموقع."
 }

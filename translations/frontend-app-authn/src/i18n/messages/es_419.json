@@ -210,5 +210,6 @@
   "tels.authn.panel.point.pace": "Aprende a tu ritmo, en cualquier dispositivo",
   "tels.authn.panel.point.progress": "Sigue tu progreso y tus calificaciones",
   "tels.authn.panel.point.certificates": "Obtén certificados e insignias",
-  "tels.authn.panel.logo.alt": "Logotipo de {siteName}"
+  "tels.authn.panel.logo.alt": "Logotipo de {siteName}",
+  "tels.authn.login.tenant.mismatch": "Esta cuenta pertenece a otro sitio. Inicia sesión en ese sitio."
 }

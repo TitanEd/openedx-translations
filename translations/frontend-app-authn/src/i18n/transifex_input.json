@@ -210,5 +210,7 @@
   "tels.authn.panel.point.pace": "Learn at your own pace, on any device",
   "tels.authn.panel.point.progress": "Track your progress and grades",
   "tels.authn.panel.point.certificates": "Earn certificates and badges",
-  "tels.authn.panel.logo.alt": "{siteName} logo"
+  "tels.authn.panel.logo.alt": "{siteName} logo",
+  "tels.authn.login.tenant.mismatch": "This account belongs to another site. Please sign in on that site.",
+  "tels.authn.login.tenant.mismatch.description": "Sign-in error: the account was created on another site of the platform and can only sign in there"
 }
