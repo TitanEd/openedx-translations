@@ -1,0 +1,32 @@
+name: Merge robot
+
+# Writes on every pull request what is wrong with it and what is missing. The rules of the branches keep the merge button
+# closed until the checks are green, a second person has approved it and every remark is resolved. GitHub takes this file
+# from the default branch, so a pull request cannot change its own judge. Nothing here runs code of a pull request.
+# More: https://github.com/TitanEd/.github
+on:
+  workflow_run:
+    workflows: [PR checks, Signal]
+    types: [completed]
+  issue_comment:
+    types: [created]
+
+permissions: {}
+
+jobs:
+  robot:
+    name: Look at the open pull requests
+    if: >-
+      github.event_name == 'workflow_run'
+      || (github.event.issue.pull_request && startsWith(github.event.comment.body, '/check'))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    concurrency:
+      group: merge-robot
+    permissions:
+      actions: read
+      contents: read
+      issues: read
+      pull-requests: write
+    steps:
+      - uses: TitanEd/.github/actions/robot@main

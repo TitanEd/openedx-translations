@@ -1,0 +1,82 @@
+name: PR checks
+
+# Runs on every pull request, whatever branch it goes to. A problem the pull request adds rejects it; older ones are only
+# listed. The checks, and how to run them on your own computer: https://github.com/TitanEd/.github
+# The checks of this repository only are in .github/checks, the settings in .github/checks.yml.
+# The workflows of the original project are switched off in the settings of this repository ("Actions"): the nightly
+# collection of texts would write over ours.
+on:
+  pull_request:
+    # "edited": the pull request may now go to another branch.
+    types: [opened, synchronize, reopened, edited]
+
+permissions:
+  contents: read
+
+concurrency:
+  # A new push stops the checks of the one before.
+  group: checks-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  code:
+    name: Translations
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Get the code and the tools
+        uses: TitanEd/.github/actions/prepare@main
+
+      - name: Syntax of every file
+        if: ${{ !cancelled() }}
+        uses: TitanEd/.github/actions/check@main
+        with: {check: syntax}
+      - name: Passwords and keys in code
+        if: ${{ !cancelled() }}
+        uses: TitanEd/.github/actions/check@main
+        with: {check: secrets}
+      - name: New text translated
+        if: ${{ !cancelled() }}
+        uses: TitanEd/.github/actions/check@main
+        with: {check: complete}
+      - name: Links, scripts and names in changed texts
+        if: ${{ !cancelled() }}
+        uses: TitanEd/.github/actions/check@main
+        with: {check: changed-texts}
+
+      # The repo's own tests.
+      - name: Install what the scripts need
+        if: ${{ !cancelled() }}
+        run: |
+          sudo apt-get install --quiet --yes --no-install-recommends gettext > /dev/null
+          npm ci --no-audit --no-fund --ignore-scripts
+          ln -s "$PWD/node_modules" "$RUNNER_TEMP/before/node_modules"
+          PATH="$RUNNER_TEMP/tools/python/bin:$PATH"
+          uv venv --quiet --python 3.12 "$RUNNER_TEMP/scripts"
+          uv pip install --quiet --python "$RUNNER_TEMP/scripts/bin/python" -r requirements/test.txt
+          echo "SCRIPTS_HOME=$RUNNER_TEMP/scripts" >> "$GITHUB_ENV"
+      - name: Translation files can be used
+        if: ${{ !cancelled() }}
+        uses: TitanEd/.github/actions/check@main
+        with: {check: files}
+      - name: Tests of the scripts
+        if: ${{ !cancelled() }}
+        run: '"$SCRIPTS_HOME/bin/python" -m pytest -q scripts/tests'
+
+      - name: Keep the results for the robot
+        if: ${{ !cancelled() }}
+        uses: TitanEd/.github/actions/results@main
+
+  gate:
+    # The rules of the branches ask for this one: it is green only when every job above is.
+    name: PR gate
+    if: always()
+    needs: [code]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    steps:
+      - run: |
+          echo "The jobs above: $RESULTS"
+          ! grep -qE 'failure|cancelled|skipped' <<< "$RESULTS"
+        env:
+          RESULTS: ${{ join(needs.*.result, ' ') }}

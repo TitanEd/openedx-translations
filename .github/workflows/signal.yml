@@ -1,0 +1,19 @@
+name: Signal
+
+# Wakes the merge robot after a review or a new label. It does nothing itself, because GitHub takes this file from the
+# pull request.
+on:
+  pull_request:
+    types: [ready_for_review, converted_to_draft, labeled, unlabeled]
+  pull_request_review:
+    types: [submitted, dismissed]
+
+permissions: {}
+
+jobs:
+  signal:
+    name: Wake the robot
+    if: github.event_name == 'never'
+    runs-on: ubuntu-24.04
+    steps:
+      - run: 'true'
