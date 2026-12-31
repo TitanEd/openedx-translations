@@ -34,10 +34,14 @@ def _texts(repo, path):
     """(lines, text, translation) of a file with translations. A file with the English texts is its own translation."""
     if path.endswith(".po"):
         entries = sorted(read_catalog(repo, path).values(), key=lambda entry: entry.linenum)
-        ends = [entry.linenum for entry in entries[1:]] + [len(repo.read(path).splitlines()) + 1]
+        written = repo.read(path).splitlines()
+        ends = [entry.linenum for entry in entries[1:]] + [len(written) + 1]
         for entry, end in zip(entries, ends):
-            for form in [entry.msgstr, *entry.msgstr_plural.values()]:
-                yield range(entry.linenum, end), entry.msgid, form or entry.msgid
+            places = _places(written, entry.linenum, end)
+            text = f"{entry.msgid} {entry.msgid_plural}".strip()
+            forms = {f"msgstr[{number}]": form for number, form in entry.msgstr_plural.items()}
+            for name, form in (forms or {"msgstr": entry.msgstr}).items():
+                yield places.get(name, []) + places["msgid"], text, form or text
     elif path.endswith(".json"):
         source = PurePath(path).parent.parent / "transifex_input.json"
         texts = json.loads(repo.read(str(source))) if (repo.root / source).is_file() else {}
@@ -46,6 +50,20 @@ def _texts(repo, path):
                 ((name, translation),) = json.loads("{" + found[1] + "}").items()
                 text = texts.get(name, translation)
                 yield range(number, number + 1), text if isinstance(text, str) else translation, translation
+
+
+def _places(written, start, end):
+    """The lines of the English text ("msgid") and of each form of its translation, such as "msgstr[1]"."""
+    places, name = {}, None
+    for number in range(start, end):
+        line = written[number - 1]
+        if found := re.match(r"(msg\w+(?:\[\d+\])?)\s", line):
+            name = found[1] if found[1].startswith("msgstr") else "msgid"
+        elif not line.startswith('"'):
+            name = None
+        if name:
+            places.setdefault(name, []).append(number)
+    return places
 
 
 def _removed(repo, changes):
