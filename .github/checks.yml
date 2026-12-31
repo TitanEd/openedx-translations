@@ -1,0 +1,34 @@
+# Settings of the checks for pull requests. What each entry means: https://github.com/TitanEd/.github
+
+# Copies of libraries' texts that came with an extraction; nothing reads them.
+not_ours:
+  - "translations/**/node_modules/**"
+
+settings:
+  complete:
+    # Parts of Open edX that TitanEd Orbit does not have. Everything else needs Hindi, Arabic and Spanish.
+    unused:
+      - course-discovery
+      - credentials
+      - credentials-themes
+      - edx-enterprise
+      - frontend-app-admin-portal
+      - frontend-app-catalog
+      - frontend-app-enterprise-public-catalog
+      - frontend-app-learner-portal-enterprise
+      - frontend-app-learner-record
+      - frontend-app-library-authoring
+      - frontend-app-ora
+      - frontend-app-publisher
+      - frontend-app-support-tools
+      - frontend-enterprise
+      - openedx-app-android
+      - openedx-app-ios
+      - studio-frontend
+      - xblock-free-text-response
+      - xblock-google-drive
+      - xblock-image-explorer
+      - xblock-image-modal
+      - xblock-qualtrics-survey
+      - xblock-sql-grader
+      - xblock-submit-and-compare
