@@ -3124,6 +3124,8 @@
   "course-authoring.create-course.preview.title": "Preview",
   "course-authoring.create-course.preview.title-placeholder": "Your course title",
   "course-authoring.create-course.required.legend": "Fields marked with {asterisk} are required.",
+  "course-authoring.create-course.section.next": "Next: {section}",
+  "course-authoring.create-course.section.previous": "Back",
   "course-authoring.create-course.tips.four": "Course content, grading and the team are set up after creation, from the course outline.",
   "course-authoring.create-course.tips.one": "Pick a course number and run you can reuse: CS101 with runs 2026_T1, 2026_T2…",
   "course-authoring.create-course.tips.three": "The course stays hidden from learners until its start date, so you can build the content first.",

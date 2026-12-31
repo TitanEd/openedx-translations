@@ -3124,6 +3124,8 @@
   "course-authoring.create-course.preview.title": "Vista previa",
   "course-authoring.create-course.preview.title-placeholder": "El título de su curso",
   "course-authoring.create-course.required.legend": "Los campos marcados con {asterisk} son obligatorios.",
+  "course-authoring.create-course.section.next": "Siguiente: {section}",
+  "course-authoring.create-course.section.previous": "Atrás",
   "course-authoring.create-course.tips.four": "El contenido del curso, las calificaciones y el equipo se configuran después de la creación, desde el esquema del curso.",
   "course-authoring.create-course.tips.one": "Elija un número de curso y una versión que pueda reutilizar: CS101 con las versiones 2026_T1, 2026_T2…",
   "course-authoring.create-course.tips.three": "El curso permanece oculto para los estudiantes hasta su fecha de inicio, así que puede crear primero el contenido.",

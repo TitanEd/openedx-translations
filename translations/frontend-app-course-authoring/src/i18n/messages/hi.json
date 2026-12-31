@@ -3124,6 +3124,8 @@
   "course-authoring.create-course.preview.title": "पूर्वावलोकन",
   "course-authoring.create-course.preview.title-placeholder": "आपके पाठ्यक्रम का शीर्षक",
   "course-authoring.create-course.required.legend": "{asterisk} से चिह्नित फ़ील्ड आवश्यक हैं।",
+  "course-authoring.create-course.section.next": "आगे: {section}",
+  "course-authoring.create-course.section.previous": "वापस",
   "course-authoring.create-course.tips.four": "पाठ्यक्रम सामग्री, ग्रेडिंग और टीम पाठ्यक्रम बनने के बाद, पाठ्यक्रम की रूपरेखा से सेट किए जाते हैं।",
   "course-authoring.create-course.tips.one": "ऐसी पाठ्यक्रम संख्या और रन चुनें जिनका आप पुन: उपयोग कर सकें: CS101 के साथ रन 2026_T1, 2026_T2…",
   "course-authoring.create-course.tips.three": "पाठ्यक्रम अपनी प्रारंभ तिथि तक शिक्षार्थियों से छिपा रहता है, इसलिए आप पहले सामग्री तैयार कर सकते हैं।",

@@ -3124,6 +3124,8 @@
   "course-authoring.create-course.preview.title": "المعاينة",
   "course-authoring.create-course.preview.title-placeholder": "عنوان مساقك",
   "course-authoring.create-course.required.legend": "الحقول المميزة بعلامة {asterisk} مطلوبة.",
+  "course-authoring.create-course.section.next": "التالي: {section}",
+  "course-authoring.create-course.section.previous": "رجوع",
   "course-authoring.create-course.tips.four": "يُضبط محتوى المساق والتقييم والفريق بعد الإنشاء، من مخطط المساق.",
   "course-authoring.create-course.tips.one": "اختَر رقم مساق وتشغيلاً يمكنك إعادة استخدامهما: CS101 مع التشغيلات 2026_T1 و2026_T2…",
   "course-authoring.create-course.tips.three": "يبقى المساق مخفياً عن المتعلمين حتى تاريخ بدئه، فيمكنك إعداد المحتوى أولاً.",
